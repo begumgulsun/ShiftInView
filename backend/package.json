@@ -1,0 +1,16 @@
+{
+  "name": "shiftinview-functions",
+  "private": true,
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "check": "node --check index.js && node --check runtime.js && for f in domains/*.js lib/*.js shared/*.js; do node --check \"$f\"; done"
+  },
+  "engines": {
+    "node": "22"
+  },
+  "dependencies": {
+    "firebase-admin": "14.2.0",
+    "firebase-functions": "7.3.0",
+    "fast-xml-parser": "5.10.1"
+  }
+}

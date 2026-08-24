@@ -1,0 +1,3952 @@
+{
+  "meta": {
+    "name": "ShiftInView synthetic validation fixture",
+    "synthetic": true,
+    "warning": "All people, companies, sources, events and claims in this fixture are fictional. Never report results from this fixture as real-world or human-labeled benchmark performance.",
+    "generatedAt": "2026-08-14T02:30:00Z"
+  },
+  "clusters": [
+    {
+      "id": "syn-cluster-01",
+      "title": "NebulaCore previews AI accelerator with a new efficiency target",
+      "canonicalArticleId": "syn-cluster-01-a3",
+      "articleIds": [
+        "syn-cluster-01-a1",
+        "syn-cluster-01-a2",
+        "syn-cluster-01-a3"
+      ],
+      "sourceNames": [
+        "SIV Lab Wire",
+        "Synthetic Research Desk",
+        "Fictional Company Newsroom"
+      ],
+      "sourceCount": 3,
+      "topics": [
+        "AI Infrastructure"
+      ],
+      "entities": [
+        "NebulaCore"
+      ],
+      "primarySourceAvailable": true,
+      "eventType": "Product Launch",
+      "agreementStatus": "partial agreement",
+      "agreementNote": "Synthetic sources agree on the event; exact performance details remain unverified.",
+      "signalScore": 5.5,
+      "updatedAt": "2026-08-13T15:00:00+00:00",
+      "cohesionScore": 0.88,
+      "needsReview": false,
+      "lastMaterialChangeAt": "2026-08-13T15:00:00+00:00",
+      "lastMaterialChangeSummary": "NebulaCore synthetic test state changed in stage 1.",
+      "lastMaterialChangeKinds": [
+        "wording_drift"
+      ],
+      "materialityScore": 0.55,
+      "materialChangeCount": 1,
+      "independentReportingChains": 2,
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-02",
+      "title": "NebulaCore expands AI accelerator pilot after early test results",
+      "canonicalArticleId": "syn-cluster-02-a3",
+      "articleIds": [
+        "syn-cluster-02-a1",
+        "syn-cluster-02-a2",
+        "syn-cluster-02-a3"
+      ],
+      "sourceNames": [
+        "SIV Lab Wire",
+        "Synthetic Research Desk",
+        "Fictional Company Newsroom"
+      ],
+      "sourceCount": 3,
+      "topics": [
+        "AI Infrastructure"
+      ],
+      "entities": [
+        "NebulaCore"
+      ],
+      "primarySourceAvailable": true,
+      "eventType": "Product Launch",
+      "agreementStatus": "partial agreement",
+      "agreementNote": "Synthetic sources agree on the event; exact performance details remain unverified.",
+      "signalScore": 6.4,
+      "updatedAt": "2026-08-13T12:00:00+00:00",
+      "cohesionScore": 0.88,
+      "needsReview": false,
+      "lastMaterialChangeAt": "2026-08-13T12:00:00+00:00",
+      "lastMaterialChangeSummary": "NebulaCore synthetic test state changed in stage 2.",
+      "lastMaterialChangeKinds": [
+        "numeric_changed"
+      ],
+      "materialityScore": 0.67,
+      "materialChangeCount": 2,
+      "independentReportingChains": 2,
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-03",
+      "title": "NebulaCore delays broad rollout of AI accelerator while validation continues",
+      "canonicalArticleId": "syn-cluster-03-a3",
+      "articleIds": [
+        "syn-cluster-03-a1",
+        "syn-cluster-03-a2",
+        "syn-cluster-03-a3"
+      ],
+      "sourceNames": [
+        "SIV Lab Wire",
+        "Synthetic Research Desk",
+        "Fictional Company Newsroom"
+      ],
+      "sourceCount": 3,
+      "topics": [
+        "AI Infrastructure"
+      ],
+      "entities": [
+        "NebulaCore"
+      ],
+      "primarySourceAvailable": true,
+      "eventType": "Product Launch",
+      "agreementStatus": "partial agreement",
+      "agreementNote": "Synthetic sources agree on the event; exact performance details remain unverified.",
+      "signalScore": 7.3,
+      "updatedAt": "2026-08-13T09:00:00+00:00",
+      "cohesionScore": 0.88,
+      "needsReview": false,
+      "lastMaterialChangeAt": "2026-08-13T09:00:00+00:00",
+      "lastMaterialChangeSummary": "NebulaCore synthetic test state changed in stage 3.",
+      "lastMaterialChangeKinds": [
+        "wording_drift"
+      ],
+      "materialityScore": 0.79,
+      "materialChangeCount": 3,
+      "independentReportingChains": 2,
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-04",
+      "title": "AtlasForge previews warehouse humanoid with a new efficiency target",
+      "canonicalArticleId": "syn-cluster-04-a3",
+      "articleIds": [
+        "syn-cluster-04-a1",
+        "syn-cluster-04-a2",
+        "syn-cluster-04-a3"
+      ],
+      "sourceNames": [
+        "SIV Lab Wire",
+        "Synthetic Research Desk",
+        "Fictional Company Newsroom"
+      ],
+      "sourceCount": 3,
+      "topics": [
+        "Robotics"
+      ],
+      "entities": [
+        "AtlasForge"
+      ],
+      "primarySourceAvailable": true,
+      "eventType": "Benchmark",
+      "agreementStatus": "partial agreement",
+      "agreementNote": "Synthetic sources agree on the event; exact performance details remain unverified.",
+      "signalScore": 5.5,
+      "updatedAt": "2026-08-13T06:00:00+00:00",
+      "cohesionScore": 0.88,
+      "needsReview": false,
+      "lastMaterialChangeAt": "2026-08-13T06:00:00+00:00",
+      "lastMaterialChangeSummary": "AtlasForge synthetic test state changed in stage 1.",
+      "lastMaterialChangeKinds": [
+        "wording_drift"
+      ],
+      "materialityScore": 0.55,
+      "materialChangeCount": 1,
+      "independentReportingChains": 2,
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-05",
+      "title": "AtlasForge expands warehouse humanoid pilot after early test results",
+      "canonicalArticleId": "syn-cluster-05-a3",
+      "articleIds": [
+        "syn-cluster-05-a1",
+        "syn-cluster-05-a2",
+        "syn-cluster-05-a3"
+      ],
+      "sourceNames": [
+        "SIV Lab Wire",
+        "Synthetic Research Desk",
+        "Fictional Company Newsroom"
+      ],
+      "sourceCount": 3,
+      "topics": [
+        "Robotics"
+      ],
+      "entities": [
+        "AtlasForge"
+      ],
+      "primarySourceAvailable": true,
+      "eventType": "Benchmark",
+      "agreementStatus": "partial agreement",
+      "agreementNote": "Synthetic sources agree on the event; exact performance details remain unverified.",
+      "signalScore": 6.4,
+      "updatedAt": "2026-08-13T03:00:00+00:00",
+      "cohesionScore": 0.88,
+      "needsReview": false,
+      "lastMaterialChangeAt": "2026-08-13T03:00:00+00:00",
+      "lastMaterialChangeSummary": "AtlasForge synthetic test state changed in stage 2.",
+      "lastMaterialChangeKinds": [
+        "numeric_changed"
+      ],
+      "materialityScore": 0.67,
+      "materialChangeCount": 2,
+      "independentReportingChains": 2,
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-06",
+      "title": "AtlasForge delays broad rollout of warehouse humanoid while validation continues",
+      "canonicalArticleId": "syn-cluster-06-a3",
+      "articleIds": [
+        "syn-cluster-06-a1",
+        "syn-cluster-06-a2",
+        "syn-cluster-06-a3"
+      ],
+      "sourceNames": [
+        "SIV Lab Wire",
+        "Synthetic Research Desk",
+        "Fictional Company Newsroom"
+      ],
+      "sourceCount": 3,
+      "topics": [
+        "Robotics"
+      ],
+      "entities": [
+        "AtlasForge"
+      ],
+      "primarySourceAvailable": true,
+      "eventType": "Benchmark",
+      "agreementStatus": "partial agreement",
+      "agreementNote": "Synthetic sources agree on the event; exact performance details remain unverified.",
+      "signalScore": 7.3,
+      "updatedAt": "2026-08-13T00:00:00+00:00",
+      "cohesionScore": 0.88,
+      "needsReview": false,
+      "lastMaterialChangeAt": "2026-08-13T00:00:00+00:00",
+      "lastMaterialChangeSummary": "AtlasForge synthetic test state changed in stage 3.",
+      "lastMaterialChangeKinds": [
+        "wording_drift"
+      ],
+      "materialityScore": 0.79,
+      "materialChangeCount": 3,
+      "independentReportingChains": 2,
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-07",
+      "title": "QubitRiver previews error-corrected processor with a new efficiency target",
+      "canonicalArticleId": "syn-cluster-07-a3",
+      "articleIds": [
+        "syn-cluster-07-a1",
+        "syn-cluster-07-a2",
+        "syn-cluster-07-a3"
+      ],
+      "sourceNames": [
+        "SIV Lab Wire",
+        "Synthetic Research Desk",
+        "Fictional Company Newsroom"
+      ],
+      "sourceCount": 3,
+      "topics": [
+        "Quantum Computing"
+      ],
+      "entities": [
+        "QubitRiver"
+      ],
+      "primarySourceAvailable": true,
+      "eventType": "Research",
+      "agreementStatus": "partial agreement",
+      "agreementNote": "Synthetic sources agree on the event; exact performance details remain unverified.",
+      "signalScore": 5.5,
+      "updatedAt": "2026-08-12T21:00:00+00:00",
+      "cohesionScore": 0.88,
+      "needsReview": false,
+      "lastMaterialChangeAt": "2026-08-12T21:00:00+00:00",
+      "lastMaterialChangeSummary": "QubitRiver synthetic test state changed in stage 1.",
+      "lastMaterialChangeKinds": [
+        "wording_drift"
+      ],
+      "materialityScore": 0.55,
+      "materialChangeCount": 1,
+      "independentReportingChains": 2,
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-08",
+      "title": "QubitRiver expands error-corrected processor pilot after early test results",
+      "canonicalArticleId": "syn-cluster-08-a3",
+      "articleIds": [
+        "syn-cluster-08-a1",
+        "syn-cluster-08-a2",
+        "syn-cluster-08-a3"
+      ],
+      "sourceNames": [
+        "SIV Lab Wire",
+        "Synthetic Research Desk",
+        "Fictional Company Newsroom"
+      ],
+      "sourceCount": 3,
+      "topics": [
+        "Quantum Computing"
+      ],
+      "entities": [
+        "QubitRiver"
+      ],
+      "primarySourceAvailable": true,
+      "eventType": "Research",
+      "agreementStatus": "partial agreement",
+      "agreementNote": "Synthetic sources agree on the event; exact performance details remain unverified.",
+      "signalScore": 6.4,
+      "updatedAt": "2026-08-12T18:00:00+00:00",
+      "cohesionScore": 0.88,
+      "needsReview": false,
+      "lastMaterialChangeAt": "2026-08-12T18:00:00+00:00",
+      "lastMaterialChangeSummary": "QubitRiver synthetic test state changed in stage 2.",
+      "lastMaterialChangeKinds": [
+        "numeric_changed"
+      ],
+      "materialityScore": 0.67,
+      "materialChangeCount": 2,
+      "independentReportingChains": 2,
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-09",
+      "title": "QubitRiver delays broad rollout of error-corrected processor while validation continues",
+      "canonicalArticleId": "syn-cluster-09-a3",
+      "articleIds": [
+        "syn-cluster-09-a1",
+        "syn-cluster-09-a2",
+        "syn-cluster-09-a3"
+      ],
+      "sourceNames": [
+        "SIV Lab Wire",
+        "Synthetic Research Desk",
+        "Fictional Company Newsroom"
+      ],
+      "sourceCount": 3,
+      "topics": [
+        "Quantum Computing"
+      ],
+      "entities": [
+        "QubitRiver"
+      ],
+      "primarySourceAvailable": true,
+      "eventType": "Research",
+      "agreementStatus": "partial agreement",
+      "agreementNote": "Synthetic sources agree on the event; exact performance details remain unverified.",
+      "signalScore": 7.3,
+      "updatedAt": "2026-08-12T15:00:00+00:00",
+      "cohesionScore": 0.88,
+      "needsReview": false,
+      "lastMaterialChangeAt": "2026-08-12T15:00:00+00:00",
+      "lastMaterialChangeSummary": "QubitRiver synthetic test state changed in stage 3.",
+      "lastMaterialChangeKinds": [
+        "wording_drift"
+      ],
+      "materialityScore": 0.79,
+      "materialChangeCount": 3,
+      "independentReportingChains": 2,
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-10",
+      "title": "CipherLoom previews zero-trust gateway with a new efficiency target",
+      "canonicalArticleId": "syn-cluster-10-a3",
+      "articleIds": [
+        "syn-cluster-10-a1",
+        "syn-cluster-10-a2",
+        "syn-cluster-10-a3"
+      ],
+      "sourceNames": [
+        "SIV Lab Wire",
+        "Synthetic Research Desk",
+        "Fictional Company Newsroom"
+      ],
+      "sourceCount": 3,
+      "topics": [
+        "Cybersecurity"
+      ],
+      "entities": [
+        "CipherLoom"
+      ],
+      "primarySourceAvailable": true,
+      "eventType": "Security Incident",
+      "agreementStatus": "partial agreement",
+      "agreementNote": "Synthetic sources agree on the event; exact performance details remain unverified.",
+      "signalScore": 5.5,
+      "updatedAt": "2026-08-12T12:00:00+00:00",
+      "cohesionScore": 0.88,
+      "needsReview": false,
+      "lastMaterialChangeAt": "2026-08-12T12:00:00+00:00",
+      "lastMaterialChangeSummary": "CipherLoom synthetic test state changed in stage 1.",
+      "lastMaterialChangeKinds": [
+        "wording_drift"
+      ],
+      "materialityScore": 0.55,
+      "materialChangeCount": 1,
+      "independentReportingChains": 2,
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-11",
+      "title": "CipherLoom expands zero-trust gateway pilot after early test results",
+      "canonicalArticleId": "syn-cluster-11-a3",
+      "articleIds": [
+        "syn-cluster-11-a1",
+        "syn-cluster-11-a2",
+        "syn-cluster-11-a3"
+      ],
+      "sourceNames": [
+        "SIV Lab Wire",
+        "Synthetic Research Desk",
+        "Fictional Company Newsroom"
+      ],
+      "sourceCount": 3,
+      "topics": [
+        "Cybersecurity"
+      ],
+      "entities": [
+        "CipherLoom"
+      ],
+      "primarySourceAvailable": true,
+      "eventType": "Security Incident",
+      "agreementStatus": "partial agreement",
+      "agreementNote": "Synthetic sources agree on the event; exact performance details remain unverified.",
+      "signalScore": 6.4,
+      "updatedAt": "2026-08-12T09:00:00+00:00",
+      "cohesionScore": 0.88,
+      "needsReview": false,
+      "lastMaterialChangeAt": "2026-08-12T09:00:00+00:00",
+      "lastMaterialChangeSummary": "CipherLoom synthetic test state changed in stage 2.",
+      "lastMaterialChangeKinds": [
+        "numeric_changed"
+      ],
+      "materialityScore": 0.67,
+      "materialChangeCount": 2,
+      "independentReportingChains": 2,
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-12",
+      "title": "CipherLoom delays broad rollout of zero-trust gateway while validation continues",
+      "canonicalArticleId": "syn-cluster-12-a3",
+      "articleIds": [
+        "syn-cluster-12-a1",
+        "syn-cluster-12-a2",
+        "syn-cluster-12-a3"
+      ],
+      "sourceNames": [
+        "SIV Lab Wire",
+        "Synthetic Research Desk",
+        "Fictional Company Newsroom"
+      ],
+      "sourceCount": 3,
+      "topics": [
+        "Cybersecurity"
+      ],
+      "entities": [
+        "CipherLoom"
+      ],
+      "primarySourceAvailable": true,
+      "eventType": "Security Incident",
+      "agreementStatus": "partial agreement",
+      "agreementNote": "Synthetic sources agree on the event; exact performance details remain unverified.",
+      "signalScore": 7.3,
+      "updatedAt": "2026-08-12T06:00:00+00:00",
+      "cohesionScore": 0.88,
+      "needsReview": false,
+      "lastMaterialChangeAt": "2026-08-12T06:00:00+00:00",
+      "lastMaterialChangeSummary": "CipherLoom synthetic test state changed in stage 3.",
+      "lastMaterialChangeKinds": [
+        "wording_drift"
+      ],
+      "materialityScore": 0.79,
+      "materialChangeCount": 3,
+      "independentReportingChains": 2,
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-13",
+      "title": "ThermaGrid previews industrial heat battery with a new efficiency target",
+      "canonicalArticleId": "syn-cluster-13-a3",
+      "articleIds": [
+        "syn-cluster-13-a1",
+        "syn-cluster-13-a2",
+        "syn-cluster-13-a3"
+      ],
+      "sourceNames": [
+        "SIV Lab Wire",
+        "Synthetic Research Desk",
+        "Fictional Company Newsroom"
+      ],
+      "sourceCount": 3,
+      "topics": [
+        "Climate Tech"
+      ],
+      "entities": [
+        "ThermaGrid"
+      ],
+      "primarySourceAvailable": true,
+      "eventType": "Partnership",
+      "agreementStatus": "partial agreement",
+      "agreementNote": "Synthetic sources agree on the event; exact performance details remain unverified.",
+      "signalScore": 5.5,
+      "updatedAt": "2026-08-12T03:00:00+00:00",
+      "cohesionScore": 0.88,
+      "needsReview": false,
+      "lastMaterialChangeAt": "2026-08-12T03:00:00+00:00",
+      "lastMaterialChangeSummary": "ThermaGrid synthetic test state changed in stage 1.",
+      "lastMaterialChangeKinds": [
+        "wording_drift"
+      ],
+      "materialityScore": 0.55,
+      "materialChangeCount": 1,
+      "independentReportingChains": 2,
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-14",
+      "title": "ThermaGrid expands industrial heat battery pilot after early test results",
+      "canonicalArticleId": "syn-cluster-14-a3",
+      "articleIds": [
+        "syn-cluster-14-a1",
+        "syn-cluster-14-a2",
+        "syn-cluster-14-a3"
+      ],
+      "sourceNames": [
+        "SIV Lab Wire",
+        "Synthetic Research Desk",
+        "Fictional Company Newsroom"
+      ],
+      "sourceCount": 3,
+      "topics": [
+        "Climate Tech"
+      ],
+      "entities": [
+        "ThermaGrid"
+      ],
+      "primarySourceAvailable": true,
+      "eventType": "Partnership",
+      "agreementStatus": "partial agreement",
+      "agreementNote": "Synthetic sources agree on the event; exact performance details remain unverified.",
+      "signalScore": 6.4,
+      "updatedAt": "2026-08-12T00:00:00+00:00",
+      "cohesionScore": 0.88,
+      "needsReview": false,
+      "lastMaterialChangeAt": "2026-08-12T00:00:00+00:00",
+      "lastMaterialChangeSummary": "ThermaGrid synthetic test state changed in stage 2.",
+      "lastMaterialChangeKinds": [
+        "numeric_changed"
+      ],
+      "materialityScore": 0.67,
+      "materialChangeCount": 2,
+      "independentReportingChains": 2,
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-15",
+      "title": "ThermaGrid delays broad rollout of industrial heat battery while validation continues",
+      "canonicalArticleId": "syn-cluster-15-a3",
+      "articleIds": [
+        "syn-cluster-15-a1",
+        "syn-cluster-15-a2",
+        "syn-cluster-15-a3"
+      ],
+      "sourceNames": [
+        "SIV Lab Wire",
+        "Synthetic Research Desk",
+        "Fictional Company Newsroom"
+      ],
+      "sourceCount": 3,
+      "topics": [
+        "Climate Tech"
+      ],
+      "entities": [
+        "ThermaGrid"
+      ],
+      "primarySourceAvailable": true,
+      "eventType": "Partnership",
+      "agreementStatus": "partial agreement",
+      "agreementNote": "Synthetic sources agree on the event; exact performance details remain unverified.",
+      "signalScore": 7.3,
+      "updatedAt": "2026-08-11T21:00:00+00:00",
+      "cohesionScore": 0.88,
+      "needsReview": false,
+      "lastMaterialChangeAt": "2026-08-11T21:00:00+00:00",
+      "lastMaterialChangeSummary": "ThermaGrid synthetic test state changed in stage 3.",
+      "lastMaterialChangeKinds": [
+        "wording_drift"
+      ],
+      "materialityScore": 0.79,
+      "materialChangeCount": 3,
+      "independentReportingChains": 2,
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-16",
+      "title": "GeneHarbor previews protein design platform with a new efficiency target",
+      "canonicalArticleId": "syn-cluster-16-a3",
+      "articleIds": [
+        "syn-cluster-16-a1",
+        "syn-cluster-16-a2",
+        "syn-cluster-16-a3"
+      ],
+      "sourceNames": [
+        "SIV Lab Wire",
+        "Synthetic Research Desk",
+        "Fictional Company Newsroom"
+      ],
+      "sourceCount": 3,
+      "topics": [
+        "Biotechnology"
+      ],
+      "entities": [
+        "GeneHarbor"
+      ],
+      "primarySourceAvailable": true,
+      "eventType": "Research",
+      "agreementStatus": "partial agreement",
+      "agreementNote": "Synthetic sources agree on the event; exact performance details remain unverified.",
+      "signalScore": 5.5,
+      "updatedAt": "2026-08-11T18:00:00+00:00",
+      "cohesionScore": 0.88,
+      "needsReview": false,
+      "lastMaterialChangeAt": "2026-08-11T18:00:00+00:00",
+      "lastMaterialChangeSummary": "GeneHarbor synthetic test state changed in stage 1.",
+      "lastMaterialChangeKinds": [
+        "wording_drift"
+      ],
+      "materialityScore": 0.55,
+      "materialChangeCount": 1,
+      "independentReportingChains": 2,
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-17",
+      "title": "GeneHarbor expands protein design platform pilot after early test results",
+      "canonicalArticleId": "syn-cluster-17-a3",
+      "articleIds": [
+        "syn-cluster-17-a1",
+        "syn-cluster-17-a2",
+        "syn-cluster-17-a3"
+      ],
+      "sourceNames": [
+        "SIV Lab Wire",
+        "Synthetic Research Desk",
+        "Fictional Company Newsroom"
+      ],
+      "sourceCount": 3,
+      "topics": [
+        "Biotechnology"
+      ],
+      "entities": [
+        "GeneHarbor"
+      ],
+      "primarySourceAvailable": true,
+      "eventType": "Research",
+      "agreementStatus": "partial agreement",
+      "agreementNote": "Synthetic sources agree on the event; exact performance details remain unverified.",
+      "signalScore": 6.4,
+      "updatedAt": "2026-08-11T15:00:00+00:00",
+      "cohesionScore": 0.88,
+      "needsReview": false,
+      "lastMaterialChangeAt": "2026-08-11T15:00:00+00:00",
+      "lastMaterialChangeSummary": "GeneHarbor synthetic test state changed in stage 2.",
+      "lastMaterialChangeKinds": [
+        "numeric_changed"
+      ],
+      "materialityScore": 0.67,
+      "materialChangeCount": 2,
+      "independentReportingChains": 2,
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-18",
+      "title": "GeneHarbor delays broad rollout of protein design platform while validation continues",
+      "canonicalArticleId": "syn-cluster-18-a3",
+      "articleIds": [
+        "syn-cluster-18-a1",
+        "syn-cluster-18-a2",
+        "syn-cluster-18-a3"
+      ],
+      "sourceNames": [
+        "SIV Lab Wire",
+        "Synthetic Research Desk",
+        "Fictional Company Newsroom"
+      ],
+      "sourceCount": 3,
+      "topics": [
+        "Biotechnology"
+      ],
+      "entities": [
+        "GeneHarbor"
+      ],
+      "primarySourceAvailable": true,
+      "eventType": "Research",
+      "agreementStatus": "partial agreement",
+      "agreementNote": "Synthetic sources agree on the event; exact performance details remain unverified.",
+      "signalScore": 7.3,
+      "updatedAt": "2026-08-11T12:00:00+00:00",
+      "cohesionScore": 0.88,
+      "needsReview": false,
+      "lastMaterialChangeAt": "2026-08-11T12:00:00+00:00",
+      "lastMaterialChangeSummary": "GeneHarbor synthetic test state changed in stage 3.",
+      "lastMaterialChangeKinds": [
+        "wording_drift"
+      ],
+      "materialityScore": 0.79,
+      "materialChangeCount": 3,
+      "independentReportingChains": 2,
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-19",
+      "title": "OrbitalWeave previews reusable transfer vehicle with a new efficiency target",
+      "canonicalArticleId": "syn-cluster-19-a3",
+      "articleIds": [
+        "syn-cluster-19-a1",
+        "syn-cluster-19-a2",
+        "syn-cluster-19-a3"
+      ],
+      "sourceNames": [
+        "SIV Lab Wire",
+        "Synthetic Research Desk",
+        "Fictional Company Newsroom"
+      ],
+      "sourceCount": 3,
+      "topics": [
+        "Space Technology"
+      ],
+      "entities": [
+        "OrbitalWeave"
+      ],
+      "primarySourceAvailable": true,
+      "eventType": "Funding",
+      "agreementStatus": "partial agreement",
+      "agreementNote": "Synthetic sources agree on the event; exact performance details remain unverified.",
+      "signalScore": 5.5,
+      "updatedAt": "2026-08-11T09:00:00+00:00",
+      "cohesionScore": 0.88,
+      "needsReview": false,
+      "lastMaterialChangeAt": "2026-08-11T09:00:00+00:00",
+      "lastMaterialChangeSummary": "OrbitalWeave synthetic test state changed in stage 1.",
+      "lastMaterialChangeKinds": [
+        "wording_drift"
+      ],
+      "materialityScore": 0.55,
+      "materialChangeCount": 1,
+      "independentReportingChains": 2,
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-20",
+      "title": "OrbitalWeave expands reusable transfer vehicle pilot after early test results",
+      "canonicalArticleId": "syn-cluster-20-a3",
+      "articleIds": [
+        "syn-cluster-20-a1",
+        "syn-cluster-20-a2",
+        "syn-cluster-20-a3"
+      ],
+      "sourceNames": [
+        "SIV Lab Wire",
+        "Synthetic Research Desk",
+        "Fictional Company Newsroom"
+      ],
+      "sourceCount": 3,
+      "topics": [
+        "Space Technology"
+      ],
+      "entities": [
+        "OrbitalWeave"
+      ],
+      "primarySourceAvailable": true,
+      "eventType": "Funding",
+      "agreementStatus": "partial agreement",
+      "agreementNote": "Synthetic sources agree on the event; exact performance details remain unverified.",
+      "signalScore": 6.4,
+      "updatedAt": "2026-08-11T06:00:00+00:00",
+      "cohesionScore": 0.88,
+      "needsReview": false,
+      "lastMaterialChangeAt": "2026-08-11T06:00:00+00:00",
+      "lastMaterialChangeSummary": "OrbitalWeave synthetic test state changed in stage 2.",
+      "lastMaterialChangeKinds": [
+        "numeric_changed"
+      ],
+      "materialityScore": 0.67,
+      "materialChangeCount": 2,
+      "independentReportingChains": 2,
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-21",
+      "title": "OrbitalWeave delays broad rollout of reusable transfer vehicle while validation continues",
+      "canonicalArticleId": "syn-cluster-21-a3",
+      "articleIds": [
+        "syn-cluster-21-a1",
+        "syn-cluster-21-a2",
+        "syn-cluster-21-a3"
+      ],
+      "sourceNames": [
+        "SIV Lab Wire",
+        "Synthetic Research Desk",
+        "Fictional Company Newsroom"
+      ],
+      "sourceCount": 3,
+      "topics": [
+        "Space Technology"
+      ],
+      "entities": [
+        "OrbitalWeave"
+      ],
+      "primarySourceAvailable": true,
+      "eventType": "Funding",
+      "agreementStatus": "partial agreement",
+      "agreementNote": "Synthetic sources agree on the event; exact performance details remain unverified.",
+      "signalScore": 7.3,
+      "updatedAt": "2026-08-11T03:00:00+00:00",
+      "cohesionScore": 0.88,
+      "needsReview": false,
+      "lastMaterialChangeAt": "2026-08-11T03:00:00+00:00",
+      "lastMaterialChangeSummary": "OrbitalWeave synthetic test state changed in stage 3.",
+      "lastMaterialChangeKinds": [
+        "wording_drift"
+      ],
+      "materialityScore": 0.79,
+      "materialChangeCount": 3,
+      "independentReportingChains": 2,
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-22",
+      "title": "CodeHarbor previews AI code review engine with a new efficiency target",
+      "canonicalArticleId": "syn-cluster-22-a3",
+      "articleIds": [
+        "syn-cluster-22-a1",
+        "syn-cluster-22-a2",
+        "syn-cluster-22-a3"
+      ],
+      "sourceNames": [
+        "SIV Lab Wire",
+        "Synthetic Research Desk",
+        "Fictional Company Newsroom"
+      ],
+      "sourceCount": 3,
+      "topics": [
+        "Developer Tools"
+      ],
+      "entities": [
+        "CodeHarbor"
+      ],
+      "primarySourceAvailable": true,
+      "eventType": "Product Launch",
+      "agreementStatus": "partial agreement",
+      "agreementNote": "Synthetic sources agree on the event; exact performance details remain unverified.",
+      "signalScore": 5.5,
+      "updatedAt": "2026-08-11T00:00:00+00:00",
+      "cohesionScore": 0.88,
+      "needsReview": false,
+      "lastMaterialChangeAt": "2026-08-11T00:00:00+00:00",
+      "lastMaterialChangeSummary": "CodeHarbor synthetic test state changed in stage 1.",
+      "lastMaterialChangeKinds": [
+        "wording_drift"
+      ],
+      "materialityScore": 0.55,
+      "materialChangeCount": 1,
+      "independentReportingChains": 2,
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-23",
+      "title": "CodeHarbor expands AI code review engine pilot after early test results",
+      "canonicalArticleId": "syn-cluster-23-a3",
+      "articleIds": [
+        "syn-cluster-23-a1",
+        "syn-cluster-23-a2",
+        "syn-cluster-23-a3"
+      ],
+      "sourceNames": [
+        "SIV Lab Wire",
+        "Synthetic Research Desk",
+        "Fictional Company Newsroom"
+      ],
+      "sourceCount": 3,
+      "topics": [
+        "Developer Tools"
+      ],
+      "entities": [
+        "CodeHarbor"
+      ],
+      "primarySourceAvailable": true,
+      "eventType": "Product Launch",
+      "agreementStatus": "partial agreement",
+      "agreementNote": "Synthetic sources agree on the event; exact performance details remain unverified.",
+      "signalScore": 6.4,
+      "updatedAt": "2026-08-10T21:00:00+00:00",
+      "cohesionScore": 0.88,
+      "needsReview": false,
+      "lastMaterialChangeAt": "2026-08-10T21:00:00+00:00",
+      "lastMaterialChangeSummary": "CodeHarbor synthetic test state changed in stage 2.",
+      "lastMaterialChangeKinds": [
+        "numeric_changed"
+      ],
+      "materialityScore": 0.67,
+      "materialChangeCount": 2,
+      "independentReportingChains": 2,
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-24",
+      "title": "CodeHarbor delays broad rollout of AI code review engine while validation continues",
+      "canonicalArticleId": "syn-cluster-24-a3",
+      "articleIds": [
+        "syn-cluster-24-a1",
+        "syn-cluster-24-a2",
+        "syn-cluster-24-a3"
+      ],
+      "sourceNames": [
+        "SIV Lab Wire",
+        "Synthetic Research Desk",
+        "Fictional Company Newsroom"
+      ],
+      "sourceCount": 3,
+      "topics": [
+        "Developer Tools"
+      ],
+      "entities": [
+        "CodeHarbor"
+      ],
+      "primarySourceAvailable": true,
+      "eventType": "Product Launch",
+      "agreementStatus": "partial agreement",
+      "agreementNote": "Synthetic sources agree on the event; exact performance details remain unverified.",
+      "signalScore": 7.3,
+      "updatedAt": "2026-08-10T18:00:00+00:00",
+      "cohesionScore": 0.88,
+      "needsReview": false,
+      "lastMaterialChangeAt": "2026-08-10T18:00:00+00:00",
+      "lastMaterialChangeSummary": "CodeHarbor synthetic test state changed in stage 3.",
+      "lastMaterialChangeKinds": [
+        "wording_drift"
+      ],
+      "materialityScore": 0.79,
+      "materialChangeCount": 3,
+      "independentReportingChains": 2,
+      "_synthetic": true
+    }
+  ],
+  "articles": [
+    {
+      "id": "syn-cluster-01-a1",
+      "title": "NebulaCore previews AI accelerator with a new efficiency target",
+      "summary": "Synthetic test article about NebulaCore and AI accelerator. NebulaCore says the test target is 20% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "SIV Lab Wire",
+      "sourceType": "secondary",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-01-a1",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-01-a1",
+      "topics": [
+        "AI Infrastructure"
+      ],
+      "entities": [
+        "NebulaCore"
+      ],
+      "eventType": "Product Launch",
+      "publishedAt": "2026-08-13T15:00:00+00:00",
+      "clusterId": "syn-cluster-01",
+      "importanceScore": 4.2,
+      "claims": [
+        "NebulaCore says the test target is 20% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "NebulaCore says the test target is 20% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-01"
+    },
+    {
+      "id": "syn-cluster-01-a2",
+      "title": "NebulaCore details AI accelerator with a new efficiency target",
+      "summary": "Synthetic test article about NebulaCore and AI accelerator. The pilot includes 3 synthetic partner sites. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Synthetic Research Desk",
+      "sourceType": "research",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-01-a2",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-01-a2",
+      "topics": [
+        "AI Infrastructure"
+      ],
+      "entities": [
+        "NebulaCore"
+      ],
+      "eventType": "Product Launch",
+      "publishedAt": "2026-08-13T14:37:00+00:00",
+      "clusterId": "syn-cluster-01",
+      "importanceScore": 4.4,
+      "claims": [
+        "The pilot includes 3 synthetic partner sites."
+      ],
+      "factualClaims": [
+        "The pilot includes 3 synthetic partner sites."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-01"
+    },
+    {
+      "id": "syn-cluster-01-a3",
+      "title": "NebulaCore previews AI accelerator in a synthetic briefing",
+      "summary": "Synthetic test article about NebulaCore and AI accelerator. NebulaCore says the test target is 20% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Fictional Company Newsroom",
+      "sourceType": "company_announcement",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-01-a3",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-01-a3",
+      "topics": [
+        "AI Infrastructure"
+      ],
+      "entities": [
+        "NebulaCore"
+      ],
+      "eventType": "Product Launch",
+      "publishedAt": "2026-08-13T14:14:00+00:00",
+      "clusterId": "syn-cluster-01",
+      "importanceScore": 4.6,
+      "claims": [
+        "NebulaCore says the test target is 20% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "NebulaCore says the test target is 20% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-01"
+    },
+    {
+      "id": "syn-cluster-02-a1",
+      "title": "NebulaCore expands AI accelerator pilot after early test results",
+      "summary": "Synthetic test article about NebulaCore and AI accelerator. NebulaCore says the test target is 35% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "SIV Lab Wire",
+      "sourceType": "secondary",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-02-a1",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-02-a1",
+      "topics": [
+        "AI Infrastructure"
+      ],
+      "entities": [
+        "NebulaCore"
+      ],
+      "eventType": "Product Launch",
+      "publishedAt": "2026-08-13T12:00:00+00:00",
+      "clusterId": "syn-cluster-02",
+      "importanceScore": 4.9,
+      "claims": [
+        "NebulaCore says the test target is 35% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "NebulaCore says the test target is 35% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-02"
+    },
+    {
+      "id": "syn-cluster-02-a2",
+      "title": "NebulaCore reports AI accelerator pilot after early test results",
+      "summary": "Synthetic test article about NebulaCore and AI accelerator. The pilot includes 5 synthetic partner sites. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Synthetic Research Desk",
+      "sourceType": "research",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-02-a2",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-02-a2",
+      "topics": [
+        "AI Infrastructure"
+      ],
+      "entities": [
+        "NebulaCore"
+      ],
+      "eventType": "Product Launch",
+      "publishedAt": "2026-08-13T11:37:00+00:00",
+      "clusterId": "syn-cluster-02",
+      "importanceScore": 5.1,
+      "claims": [
+        "The pilot includes 5 synthetic partner sites."
+      ],
+      "factualClaims": [
+        "The pilot includes 5 synthetic partner sites."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-02"
+    },
+    {
+      "id": "syn-cluster-02-a3",
+      "title": "NebulaCore expands AI accelerator pilot after early test results",
+      "summary": "Synthetic test article about NebulaCore and AI accelerator. NebulaCore says the test target is 35% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Fictional Company Newsroom",
+      "sourceType": "company_announcement",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-02-a3",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-02-a3",
+      "topics": [
+        "AI Infrastructure"
+      ],
+      "entities": [
+        "NebulaCore"
+      ],
+      "eventType": "Product Launch",
+      "publishedAt": "2026-08-13T11:14:00+00:00",
+      "clusterId": "syn-cluster-02",
+      "importanceScore": 5.3,
+      "claims": [
+        "NebulaCore says the test target is 35% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "NebulaCore says the test target is 35% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-02"
+    },
+    {
+      "id": "syn-cluster-03-a1",
+      "title": "NebulaCore delays broad rollout of AI accelerator while validation continues",
+      "summary": "Synthetic test article about NebulaCore and AI accelerator. NebulaCore says the test target is 50% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "SIV Lab Wire",
+      "sourceType": "secondary",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-03-a1",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-03-a1",
+      "topics": [
+        "AI Infrastructure"
+      ],
+      "entities": [
+        "NebulaCore"
+      ],
+      "eventType": "Product Launch",
+      "publishedAt": "2026-08-13T09:00:00+00:00",
+      "clusterId": "syn-cluster-03",
+      "importanceScore": 5.6,
+      "claims": [
+        "NebulaCore says the test target is 50% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "NebulaCore says the test target is 50% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-03"
+    },
+    {
+      "id": "syn-cluster-03-a2",
+      "title": "NebulaCore confirms delay broad rollout of AI accelerator while validation continues",
+      "summary": "Synthetic test article about NebulaCore and AI accelerator. The pilot includes 7 synthetic partner sites. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Synthetic Research Desk",
+      "sourceType": "research",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-03-a2",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-03-a2",
+      "topics": [
+        "AI Infrastructure"
+      ],
+      "entities": [
+        "NebulaCore"
+      ],
+      "eventType": "Product Launch",
+      "publishedAt": "2026-08-13T08:37:00+00:00",
+      "clusterId": "syn-cluster-03",
+      "importanceScore": 5.8,
+      "claims": [
+        "The pilot includes 7 synthetic partner sites."
+      ],
+      "factualClaims": [
+        "The pilot includes 7 synthetic partner sites."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-03"
+    },
+    {
+      "id": "syn-cluster-03-a3",
+      "title": "NebulaCore delays broad rollout of AI accelerator while validation continues",
+      "summary": "Synthetic test article about NebulaCore and AI accelerator. NebulaCore says the test target is 50% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Fictional Company Newsroom",
+      "sourceType": "company_announcement",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-03-a3",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-03-a3",
+      "topics": [
+        "AI Infrastructure"
+      ],
+      "entities": [
+        "NebulaCore"
+      ],
+      "eventType": "Product Launch",
+      "publishedAt": "2026-08-13T08:14:00+00:00",
+      "clusterId": "syn-cluster-03",
+      "importanceScore": 6.0,
+      "claims": [
+        "NebulaCore says the test target is 50% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "NebulaCore says the test target is 50% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-03"
+    },
+    {
+      "id": "syn-cluster-04-a1",
+      "title": "AtlasForge previews warehouse humanoid with a new efficiency target",
+      "summary": "Synthetic test article about AtlasForge and warehouse humanoid. AtlasForge says the test target is 20% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "SIV Lab Wire",
+      "sourceType": "secondary",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-04-a1",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-04-a1",
+      "topics": [
+        "Robotics"
+      ],
+      "entities": [
+        "AtlasForge"
+      ],
+      "eventType": "Benchmark",
+      "publishedAt": "2026-08-13T06:00:00+00:00",
+      "clusterId": "syn-cluster-04",
+      "importanceScore": 4.2,
+      "claims": [
+        "AtlasForge says the test target is 20% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "AtlasForge says the test target is 20% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-04"
+    },
+    {
+      "id": "syn-cluster-04-a2",
+      "title": "AtlasForge details warehouse humanoid with a new efficiency target",
+      "summary": "Synthetic test article about AtlasForge and warehouse humanoid. The pilot includes 3 synthetic partner sites. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Synthetic Research Desk",
+      "sourceType": "research",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-04-a2",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-04-a2",
+      "topics": [
+        "Robotics"
+      ],
+      "entities": [
+        "AtlasForge"
+      ],
+      "eventType": "Benchmark",
+      "publishedAt": "2026-08-13T05:37:00+00:00",
+      "clusterId": "syn-cluster-04",
+      "importanceScore": 4.4,
+      "claims": [
+        "The pilot includes 3 synthetic partner sites."
+      ],
+      "factualClaims": [
+        "The pilot includes 3 synthetic partner sites."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-04"
+    },
+    {
+      "id": "syn-cluster-04-a3",
+      "title": "AtlasForge previews warehouse humanoid in a synthetic briefing",
+      "summary": "Synthetic test article about AtlasForge and warehouse humanoid. AtlasForge says the test target is 20% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Fictional Company Newsroom",
+      "sourceType": "company_announcement",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-04-a3",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-04-a3",
+      "topics": [
+        "Robotics"
+      ],
+      "entities": [
+        "AtlasForge"
+      ],
+      "eventType": "Benchmark",
+      "publishedAt": "2026-08-13T05:14:00+00:00",
+      "clusterId": "syn-cluster-04",
+      "importanceScore": 4.6,
+      "claims": [
+        "AtlasForge says the test target is 20% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "AtlasForge says the test target is 20% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-04"
+    },
+    {
+      "id": "syn-cluster-05-a1",
+      "title": "AtlasForge expands warehouse humanoid pilot after early test results",
+      "summary": "Synthetic test article about AtlasForge and warehouse humanoid. AtlasForge says the test target is 35% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "SIV Lab Wire",
+      "sourceType": "secondary",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-05-a1",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-05-a1",
+      "topics": [
+        "Robotics"
+      ],
+      "entities": [
+        "AtlasForge"
+      ],
+      "eventType": "Benchmark",
+      "publishedAt": "2026-08-13T03:00:00+00:00",
+      "clusterId": "syn-cluster-05",
+      "importanceScore": 4.9,
+      "claims": [
+        "AtlasForge says the test target is 35% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "AtlasForge says the test target is 35% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-05"
+    },
+    {
+      "id": "syn-cluster-05-a2",
+      "title": "AtlasForge reports warehouse humanoid pilot after early test results",
+      "summary": "Synthetic test article about AtlasForge and warehouse humanoid. The pilot includes 5 synthetic partner sites. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Synthetic Research Desk",
+      "sourceType": "research",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-05-a2",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-05-a2",
+      "topics": [
+        "Robotics"
+      ],
+      "entities": [
+        "AtlasForge"
+      ],
+      "eventType": "Benchmark",
+      "publishedAt": "2026-08-13T02:37:00+00:00",
+      "clusterId": "syn-cluster-05",
+      "importanceScore": 5.1,
+      "claims": [
+        "The pilot includes 5 synthetic partner sites."
+      ],
+      "factualClaims": [
+        "The pilot includes 5 synthetic partner sites."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-05"
+    },
+    {
+      "id": "syn-cluster-05-a3",
+      "title": "AtlasForge expands warehouse humanoid pilot after early test results",
+      "summary": "Synthetic test article about AtlasForge and warehouse humanoid. AtlasForge says the test target is 35% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Fictional Company Newsroom",
+      "sourceType": "company_announcement",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-05-a3",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-05-a3",
+      "topics": [
+        "Robotics"
+      ],
+      "entities": [
+        "AtlasForge"
+      ],
+      "eventType": "Benchmark",
+      "publishedAt": "2026-08-13T02:14:00+00:00",
+      "clusterId": "syn-cluster-05",
+      "importanceScore": 5.3,
+      "claims": [
+        "AtlasForge says the test target is 35% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "AtlasForge says the test target is 35% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-05"
+    },
+    {
+      "id": "syn-cluster-06-a1",
+      "title": "AtlasForge delays broad rollout of warehouse humanoid while validation continues",
+      "summary": "Synthetic test article about AtlasForge and warehouse humanoid. AtlasForge says the test target is 50% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "SIV Lab Wire",
+      "sourceType": "secondary",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-06-a1",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-06-a1",
+      "topics": [
+        "Robotics"
+      ],
+      "entities": [
+        "AtlasForge"
+      ],
+      "eventType": "Benchmark",
+      "publishedAt": "2026-08-13T00:00:00+00:00",
+      "clusterId": "syn-cluster-06",
+      "importanceScore": 5.6,
+      "claims": [
+        "AtlasForge says the test target is 50% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "AtlasForge says the test target is 50% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-06"
+    },
+    {
+      "id": "syn-cluster-06-a2",
+      "title": "AtlasForge confirms delay broad rollout of warehouse humanoid while validation continues",
+      "summary": "Synthetic test article about AtlasForge and warehouse humanoid. The pilot includes 7 synthetic partner sites. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Synthetic Research Desk",
+      "sourceType": "research",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-06-a2",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-06-a2",
+      "topics": [
+        "Robotics"
+      ],
+      "entities": [
+        "AtlasForge"
+      ],
+      "eventType": "Benchmark",
+      "publishedAt": "2026-08-12T23:37:00+00:00",
+      "clusterId": "syn-cluster-06",
+      "importanceScore": 5.8,
+      "claims": [
+        "The pilot includes 7 synthetic partner sites."
+      ],
+      "factualClaims": [
+        "The pilot includes 7 synthetic partner sites."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-06"
+    },
+    {
+      "id": "syn-cluster-06-a3",
+      "title": "AtlasForge delays broad rollout of warehouse humanoid while validation continues",
+      "summary": "Synthetic test article about AtlasForge and warehouse humanoid. AtlasForge says the test target is 50% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Fictional Company Newsroom",
+      "sourceType": "company_announcement",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-06-a3",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-06-a3",
+      "topics": [
+        "Robotics"
+      ],
+      "entities": [
+        "AtlasForge"
+      ],
+      "eventType": "Benchmark",
+      "publishedAt": "2026-08-12T23:14:00+00:00",
+      "clusterId": "syn-cluster-06",
+      "importanceScore": 6.0,
+      "claims": [
+        "AtlasForge says the test target is 50% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "AtlasForge says the test target is 50% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-06"
+    },
+    {
+      "id": "syn-cluster-07-a1",
+      "title": "QubitRiver previews error-corrected processor with a new efficiency target",
+      "summary": "Synthetic test article about QubitRiver and error-corrected processor. QubitRiver says the test target is 20% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "SIV Lab Wire",
+      "sourceType": "secondary",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-07-a1",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-07-a1",
+      "topics": [
+        "Quantum Computing"
+      ],
+      "entities": [
+        "QubitRiver"
+      ],
+      "eventType": "Research",
+      "publishedAt": "2026-08-12T21:00:00+00:00",
+      "clusterId": "syn-cluster-07",
+      "importanceScore": 4.2,
+      "claims": [
+        "QubitRiver says the test target is 20% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "QubitRiver says the test target is 20% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-07"
+    },
+    {
+      "id": "syn-cluster-07-a2",
+      "title": "QubitRiver details error-corrected processor with a new efficiency target",
+      "summary": "Synthetic test article about QubitRiver and error-corrected processor. The pilot includes 3 synthetic partner sites. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Synthetic Research Desk",
+      "sourceType": "research",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-07-a2",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-07-a2",
+      "topics": [
+        "Quantum Computing"
+      ],
+      "entities": [
+        "QubitRiver"
+      ],
+      "eventType": "Research",
+      "publishedAt": "2026-08-12T20:37:00+00:00",
+      "clusterId": "syn-cluster-07",
+      "importanceScore": 4.4,
+      "claims": [
+        "The pilot includes 3 synthetic partner sites."
+      ],
+      "factualClaims": [
+        "The pilot includes 3 synthetic partner sites."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-07"
+    },
+    {
+      "id": "syn-cluster-07-a3",
+      "title": "QubitRiver previews error-corrected processor in a synthetic briefing",
+      "summary": "Synthetic test article about QubitRiver and error-corrected processor. QubitRiver says the test target is 20% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Fictional Company Newsroom",
+      "sourceType": "company_announcement",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-07-a3",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-07-a3",
+      "topics": [
+        "Quantum Computing"
+      ],
+      "entities": [
+        "QubitRiver"
+      ],
+      "eventType": "Research",
+      "publishedAt": "2026-08-12T20:14:00+00:00",
+      "clusterId": "syn-cluster-07",
+      "importanceScore": 4.6,
+      "claims": [
+        "QubitRiver says the test target is 20% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "QubitRiver says the test target is 20% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-07"
+    },
+    {
+      "id": "syn-cluster-08-a1",
+      "title": "QubitRiver expands error-corrected processor pilot after early test results",
+      "summary": "Synthetic test article about QubitRiver and error-corrected processor. QubitRiver says the test target is 35% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "SIV Lab Wire",
+      "sourceType": "secondary",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-08-a1",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-08-a1",
+      "topics": [
+        "Quantum Computing"
+      ],
+      "entities": [
+        "QubitRiver"
+      ],
+      "eventType": "Research",
+      "publishedAt": "2026-08-12T18:00:00+00:00",
+      "clusterId": "syn-cluster-08",
+      "importanceScore": 4.9,
+      "claims": [
+        "QubitRiver says the test target is 35% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "QubitRiver says the test target is 35% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-08"
+    },
+    {
+      "id": "syn-cluster-08-a2",
+      "title": "QubitRiver reports error-corrected processor pilot after early test results",
+      "summary": "Synthetic test article about QubitRiver and error-corrected processor. The pilot includes 5 synthetic partner sites. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Synthetic Research Desk",
+      "sourceType": "research",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-08-a2",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-08-a2",
+      "topics": [
+        "Quantum Computing"
+      ],
+      "entities": [
+        "QubitRiver"
+      ],
+      "eventType": "Research",
+      "publishedAt": "2026-08-12T17:37:00+00:00",
+      "clusterId": "syn-cluster-08",
+      "importanceScore": 5.1,
+      "claims": [
+        "The pilot includes 5 synthetic partner sites."
+      ],
+      "factualClaims": [
+        "The pilot includes 5 synthetic partner sites."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-08"
+    },
+    {
+      "id": "syn-cluster-08-a3",
+      "title": "QubitRiver expands error-corrected processor pilot after early test results",
+      "summary": "Synthetic test article about QubitRiver and error-corrected processor. QubitRiver says the test target is 35% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Fictional Company Newsroom",
+      "sourceType": "company_announcement",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-08-a3",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-08-a3",
+      "topics": [
+        "Quantum Computing"
+      ],
+      "entities": [
+        "QubitRiver"
+      ],
+      "eventType": "Research",
+      "publishedAt": "2026-08-12T17:14:00+00:00",
+      "clusterId": "syn-cluster-08",
+      "importanceScore": 5.3,
+      "claims": [
+        "QubitRiver says the test target is 35% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "QubitRiver says the test target is 35% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-08"
+    },
+    {
+      "id": "syn-cluster-09-a1",
+      "title": "QubitRiver delays broad rollout of error-corrected processor while validation continues",
+      "summary": "Synthetic test article about QubitRiver and error-corrected processor. QubitRiver says the test target is 50% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "SIV Lab Wire",
+      "sourceType": "secondary",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-09-a1",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-09-a1",
+      "topics": [
+        "Quantum Computing"
+      ],
+      "entities": [
+        "QubitRiver"
+      ],
+      "eventType": "Research",
+      "publishedAt": "2026-08-12T15:00:00+00:00",
+      "clusterId": "syn-cluster-09",
+      "importanceScore": 5.6,
+      "claims": [
+        "QubitRiver says the test target is 50% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "QubitRiver says the test target is 50% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-09"
+    },
+    {
+      "id": "syn-cluster-09-a2",
+      "title": "QubitRiver confirms delay broad rollout of error-corrected processor while validation continues",
+      "summary": "Synthetic test article about QubitRiver and error-corrected processor. The pilot includes 7 synthetic partner sites. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Synthetic Research Desk",
+      "sourceType": "research",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-09-a2",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-09-a2",
+      "topics": [
+        "Quantum Computing"
+      ],
+      "entities": [
+        "QubitRiver"
+      ],
+      "eventType": "Research",
+      "publishedAt": "2026-08-12T14:37:00+00:00",
+      "clusterId": "syn-cluster-09",
+      "importanceScore": 5.8,
+      "claims": [
+        "The pilot includes 7 synthetic partner sites."
+      ],
+      "factualClaims": [
+        "The pilot includes 7 synthetic partner sites."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-09"
+    },
+    {
+      "id": "syn-cluster-09-a3",
+      "title": "QubitRiver delays broad rollout of error-corrected processor while validation continues",
+      "summary": "Synthetic test article about QubitRiver and error-corrected processor. QubitRiver says the test target is 50% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Fictional Company Newsroom",
+      "sourceType": "company_announcement",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-09-a3",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-09-a3",
+      "topics": [
+        "Quantum Computing"
+      ],
+      "entities": [
+        "QubitRiver"
+      ],
+      "eventType": "Research",
+      "publishedAt": "2026-08-12T14:14:00+00:00",
+      "clusterId": "syn-cluster-09",
+      "importanceScore": 6.0,
+      "claims": [
+        "QubitRiver says the test target is 50% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "QubitRiver says the test target is 50% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-09"
+    },
+    {
+      "id": "syn-cluster-10-a1",
+      "title": "CipherLoom previews zero-trust gateway with a new efficiency target",
+      "summary": "Synthetic test article about CipherLoom and zero-trust gateway. CipherLoom says the test target is 20% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "SIV Lab Wire",
+      "sourceType": "secondary",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-10-a1",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-10-a1",
+      "topics": [
+        "Cybersecurity"
+      ],
+      "entities": [
+        "CipherLoom"
+      ],
+      "eventType": "Security Incident",
+      "publishedAt": "2026-08-12T12:00:00+00:00",
+      "clusterId": "syn-cluster-10",
+      "importanceScore": 4.2,
+      "claims": [
+        "CipherLoom says the test target is 20% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "CipherLoom says the test target is 20% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-10"
+    },
+    {
+      "id": "syn-cluster-10-a2",
+      "title": "CipherLoom details zero-trust gateway with a new efficiency target",
+      "summary": "Synthetic test article about CipherLoom and zero-trust gateway. The pilot includes 3 synthetic partner sites. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Synthetic Research Desk",
+      "sourceType": "research",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-10-a2",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-10-a2",
+      "topics": [
+        "Cybersecurity"
+      ],
+      "entities": [
+        "CipherLoom"
+      ],
+      "eventType": "Security Incident",
+      "publishedAt": "2026-08-12T11:37:00+00:00",
+      "clusterId": "syn-cluster-10",
+      "importanceScore": 4.4,
+      "claims": [
+        "The pilot includes 3 synthetic partner sites."
+      ],
+      "factualClaims": [
+        "The pilot includes 3 synthetic partner sites."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-10"
+    },
+    {
+      "id": "syn-cluster-10-a3",
+      "title": "CipherLoom previews zero-trust gateway in a synthetic briefing",
+      "summary": "Synthetic test article about CipherLoom and zero-trust gateway. CipherLoom says the test target is 20% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Fictional Company Newsroom",
+      "sourceType": "company_announcement",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-10-a3",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-10-a3",
+      "topics": [
+        "Cybersecurity"
+      ],
+      "entities": [
+        "CipherLoom"
+      ],
+      "eventType": "Security Incident",
+      "publishedAt": "2026-08-12T11:14:00+00:00",
+      "clusterId": "syn-cluster-10",
+      "importanceScore": 4.6,
+      "claims": [
+        "CipherLoom says the test target is 20% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "CipherLoom says the test target is 20% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-10"
+    },
+    {
+      "id": "syn-cluster-11-a1",
+      "title": "CipherLoom expands zero-trust gateway pilot after early test results",
+      "summary": "Synthetic test article about CipherLoom and zero-trust gateway. CipherLoom says the test target is 35% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "SIV Lab Wire",
+      "sourceType": "secondary",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-11-a1",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-11-a1",
+      "topics": [
+        "Cybersecurity"
+      ],
+      "entities": [
+        "CipherLoom"
+      ],
+      "eventType": "Security Incident",
+      "publishedAt": "2026-08-12T09:00:00+00:00",
+      "clusterId": "syn-cluster-11",
+      "importanceScore": 4.9,
+      "claims": [
+        "CipherLoom says the test target is 35% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "CipherLoom says the test target is 35% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-11"
+    },
+    {
+      "id": "syn-cluster-11-a2",
+      "title": "CipherLoom reports zero-trust gateway pilot after early test results",
+      "summary": "Synthetic test article about CipherLoom and zero-trust gateway. The pilot includes 5 synthetic partner sites. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Synthetic Research Desk",
+      "sourceType": "research",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-11-a2",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-11-a2",
+      "topics": [
+        "Cybersecurity"
+      ],
+      "entities": [
+        "CipherLoom"
+      ],
+      "eventType": "Security Incident",
+      "publishedAt": "2026-08-12T08:37:00+00:00",
+      "clusterId": "syn-cluster-11",
+      "importanceScore": 5.1,
+      "claims": [
+        "The pilot includes 5 synthetic partner sites."
+      ],
+      "factualClaims": [
+        "The pilot includes 5 synthetic partner sites."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-11"
+    },
+    {
+      "id": "syn-cluster-11-a3",
+      "title": "CipherLoom expands zero-trust gateway pilot after early test results",
+      "summary": "Synthetic test article about CipherLoom and zero-trust gateway. CipherLoom says the test target is 35% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Fictional Company Newsroom",
+      "sourceType": "company_announcement",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-11-a3",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-11-a3",
+      "topics": [
+        "Cybersecurity"
+      ],
+      "entities": [
+        "CipherLoom"
+      ],
+      "eventType": "Security Incident",
+      "publishedAt": "2026-08-12T08:14:00+00:00",
+      "clusterId": "syn-cluster-11",
+      "importanceScore": 5.3,
+      "claims": [
+        "CipherLoom says the test target is 35% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "CipherLoom says the test target is 35% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-11"
+    },
+    {
+      "id": "syn-cluster-12-a1",
+      "title": "CipherLoom delays broad rollout of zero-trust gateway while validation continues",
+      "summary": "Synthetic test article about CipherLoom and zero-trust gateway. CipherLoom says the test target is 50% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "SIV Lab Wire",
+      "sourceType": "secondary",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-12-a1",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-12-a1",
+      "topics": [
+        "Cybersecurity"
+      ],
+      "entities": [
+        "CipherLoom"
+      ],
+      "eventType": "Security Incident",
+      "publishedAt": "2026-08-12T06:00:00+00:00",
+      "clusterId": "syn-cluster-12",
+      "importanceScore": 5.6,
+      "claims": [
+        "CipherLoom says the test target is 50% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "CipherLoom says the test target is 50% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-12"
+    },
+    {
+      "id": "syn-cluster-12-a2",
+      "title": "CipherLoom confirms delay broad rollout of zero-trust gateway while validation continues",
+      "summary": "Synthetic test article about CipherLoom and zero-trust gateway. The pilot includes 7 synthetic partner sites. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Synthetic Research Desk",
+      "sourceType": "research",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-12-a2",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-12-a2",
+      "topics": [
+        "Cybersecurity"
+      ],
+      "entities": [
+        "CipherLoom"
+      ],
+      "eventType": "Security Incident",
+      "publishedAt": "2026-08-12T05:37:00+00:00",
+      "clusterId": "syn-cluster-12",
+      "importanceScore": 5.8,
+      "claims": [
+        "The pilot includes 7 synthetic partner sites."
+      ],
+      "factualClaims": [
+        "The pilot includes 7 synthetic partner sites."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-12"
+    },
+    {
+      "id": "syn-cluster-12-a3",
+      "title": "CipherLoom delays broad rollout of zero-trust gateway while validation continues",
+      "summary": "Synthetic test article about CipherLoom and zero-trust gateway. CipherLoom says the test target is 50% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Fictional Company Newsroom",
+      "sourceType": "company_announcement",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-12-a3",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-12-a3",
+      "topics": [
+        "Cybersecurity"
+      ],
+      "entities": [
+        "CipherLoom"
+      ],
+      "eventType": "Security Incident",
+      "publishedAt": "2026-08-12T05:14:00+00:00",
+      "clusterId": "syn-cluster-12",
+      "importanceScore": 6.0,
+      "claims": [
+        "CipherLoom says the test target is 50% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "CipherLoom says the test target is 50% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-12"
+    },
+    {
+      "id": "syn-cluster-13-a1",
+      "title": "ThermaGrid previews industrial heat battery with a new efficiency target",
+      "summary": "Synthetic test article about ThermaGrid and industrial heat battery. ThermaGrid says the test target is 20% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "SIV Lab Wire",
+      "sourceType": "secondary",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-13-a1",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-13-a1",
+      "topics": [
+        "Climate Tech"
+      ],
+      "entities": [
+        "ThermaGrid"
+      ],
+      "eventType": "Partnership",
+      "publishedAt": "2026-08-12T03:00:00+00:00",
+      "clusterId": "syn-cluster-13",
+      "importanceScore": 4.2,
+      "claims": [
+        "ThermaGrid says the test target is 20% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "ThermaGrid says the test target is 20% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-13"
+    },
+    {
+      "id": "syn-cluster-13-a2",
+      "title": "ThermaGrid details industrial heat battery with a new efficiency target",
+      "summary": "Synthetic test article about ThermaGrid and industrial heat battery. The pilot includes 3 synthetic partner sites. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Synthetic Research Desk",
+      "sourceType": "research",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-13-a2",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-13-a2",
+      "topics": [
+        "Climate Tech"
+      ],
+      "entities": [
+        "ThermaGrid"
+      ],
+      "eventType": "Partnership",
+      "publishedAt": "2026-08-12T02:37:00+00:00",
+      "clusterId": "syn-cluster-13",
+      "importanceScore": 4.4,
+      "claims": [
+        "The pilot includes 3 synthetic partner sites."
+      ],
+      "factualClaims": [
+        "The pilot includes 3 synthetic partner sites."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-13"
+    },
+    {
+      "id": "syn-cluster-13-a3",
+      "title": "ThermaGrid previews industrial heat battery in a synthetic briefing",
+      "summary": "Synthetic test article about ThermaGrid and industrial heat battery. ThermaGrid says the test target is 20% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Fictional Company Newsroom",
+      "sourceType": "company_announcement",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-13-a3",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-13-a3",
+      "topics": [
+        "Climate Tech"
+      ],
+      "entities": [
+        "ThermaGrid"
+      ],
+      "eventType": "Partnership",
+      "publishedAt": "2026-08-12T02:14:00+00:00",
+      "clusterId": "syn-cluster-13",
+      "importanceScore": 4.6,
+      "claims": [
+        "ThermaGrid says the test target is 20% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "ThermaGrid says the test target is 20% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-13"
+    },
+    {
+      "id": "syn-cluster-14-a1",
+      "title": "ThermaGrid expands industrial heat battery pilot after early test results",
+      "summary": "Synthetic test article about ThermaGrid and industrial heat battery. ThermaGrid says the test target is 35% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "SIV Lab Wire",
+      "sourceType": "secondary",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-14-a1",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-14-a1",
+      "topics": [
+        "Climate Tech"
+      ],
+      "entities": [
+        "ThermaGrid"
+      ],
+      "eventType": "Partnership",
+      "publishedAt": "2026-08-12T00:00:00+00:00",
+      "clusterId": "syn-cluster-14",
+      "importanceScore": 4.9,
+      "claims": [
+        "ThermaGrid says the test target is 35% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "ThermaGrid says the test target is 35% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-14"
+    },
+    {
+      "id": "syn-cluster-14-a2",
+      "title": "ThermaGrid reports industrial heat battery pilot after early test results",
+      "summary": "Synthetic test article about ThermaGrid and industrial heat battery. The pilot includes 5 synthetic partner sites. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Synthetic Research Desk",
+      "sourceType": "research",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-14-a2",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-14-a2",
+      "topics": [
+        "Climate Tech"
+      ],
+      "entities": [
+        "ThermaGrid"
+      ],
+      "eventType": "Partnership",
+      "publishedAt": "2026-08-11T23:37:00+00:00",
+      "clusterId": "syn-cluster-14",
+      "importanceScore": 5.1,
+      "claims": [
+        "The pilot includes 5 synthetic partner sites."
+      ],
+      "factualClaims": [
+        "The pilot includes 5 synthetic partner sites."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-14"
+    },
+    {
+      "id": "syn-cluster-14-a3",
+      "title": "ThermaGrid expands industrial heat battery pilot after early test results",
+      "summary": "Synthetic test article about ThermaGrid and industrial heat battery. ThermaGrid says the test target is 35% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Fictional Company Newsroom",
+      "sourceType": "company_announcement",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-14-a3",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-14-a3",
+      "topics": [
+        "Climate Tech"
+      ],
+      "entities": [
+        "ThermaGrid"
+      ],
+      "eventType": "Partnership",
+      "publishedAt": "2026-08-11T23:14:00+00:00",
+      "clusterId": "syn-cluster-14",
+      "importanceScore": 5.3,
+      "claims": [
+        "ThermaGrid says the test target is 35% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "ThermaGrid says the test target is 35% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-14"
+    },
+    {
+      "id": "syn-cluster-15-a1",
+      "title": "ThermaGrid delays broad rollout of industrial heat battery while validation continues",
+      "summary": "Synthetic test article about ThermaGrid and industrial heat battery. ThermaGrid says the test target is 50% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "SIV Lab Wire",
+      "sourceType": "secondary",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-15-a1",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-15-a1",
+      "topics": [
+        "Climate Tech"
+      ],
+      "entities": [
+        "ThermaGrid"
+      ],
+      "eventType": "Partnership",
+      "publishedAt": "2026-08-11T21:00:00+00:00",
+      "clusterId": "syn-cluster-15",
+      "importanceScore": 5.6,
+      "claims": [
+        "ThermaGrid says the test target is 50% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "ThermaGrid says the test target is 50% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-15"
+    },
+    {
+      "id": "syn-cluster-15-a2",
+      "title": "ThermaGrid confirms delay broad rollout of industrial heat battery while validation continues",
+      "summary": "Synthetic test article about ThermaGrid and industrial heat battery. The pilot includes 7 synthetic partner sites. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Synthetic Research Desk",
+      "sourceType": "research",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-15-a2",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-15-a2",
+      "topics": [
+        "Climate Tech"
+      ],
+      "entities": [
+        "ThermaGrid"
+      ],
+      "eventType": "Partnership",
+      "publishedAt": "2026-08-11T20:37:00+00:00",
+      "clusterId": "syn-cluster-15",
+      "importanceScore": 5.8,
+      "claims": [
+        "The pilot includes 7 synthetic partner sites."
+      ],
+      "factualClaims": [
+        "The pilot includes 7 synthetic partner sites."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-15"
+    },
+    {
+      "id": "syn-cluster-15-a3",
+      "title": "ThermaGrid delays broad rollout of industrial heat battery while validation continues",
+      "summary": "Synthetic test article about ThermaGrid and industrial heat battery. ThermaGrid says the test target is 50% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Fictional Company Newsroom",
+      "sourceType": "company_announcement",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-15-a3",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-15-a3",
+      "topics": [
+        "Climate Tech"
+      ],
+      "entities": [
+        "ThermaGrid"
+      ],
+      "eventType": "Partnership",
+      "publishedAt": "2026-08-11T20:14:00+00:00",
+      "clusterId": "syn-cluster-15",
+      "importanceScore": 6.0,
+      "claims": [
+        "ThermaGrid says the test target is 50% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "ThermaGrid says the test target is 50% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-15"
+    },
+    {
+      "id": "syn-cluster-16-a1",
+      "title": "GeneHarbor previews protein design platform with a new efficiency target",
+      "summary": "Synthetic test article about GeneHarbor and protein design platform. GeneHarbor says the test target is 20% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "SIV Lab Wire",
+      "sourceType": "secondary",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-16-a1",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-16-a1",
+      "topics": [
+        "Biotechnology"
+      ],
+      "entities": [
+        "GeneHarbor"
+      ],
+      "eventType": "Research",
+      "publishedAt": "2026-08-11T18:00:00+00:00",
+      "clusterId": "syn-cluster-16",
+      "importanceScore": 4.2,
+      "claims": [
+        "GeneHarbor says the test target is 20% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "GeneHarbor says the test target is 20% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-16"
+    },
+    {
+      "id": "syn-cluster-16-a2",
+      "title": "GeneHarbor details protein design platform with a new efficiency target",
+      "summary": "Synthetic test article about GeneHarbor and protein design platform. The pilot includes 3 synthetic partner sites. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Synthetic Research Desk",
+      "sourceType": "research",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-16-a2",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-16-a2",
+      "topics": [
+        "Biotechnology"
+      ],
+      "entities": [
+        "GeneHarbor"
+      ],
+      "eventType": "Research",
+      "publishedAt": "2026-08-11T17:37:00+00:00",
+      "clusterId": "syn-cluster-16",
+      "importanceScore": 4.4,
+      "claims": [
+        "The pilot includes 3 synthetic partner sites."
+      ],
+      "factualClaims": [
+        "The pilot includes 3 synthetic partner sites."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-16"
+    },
+    {
+      "id": "syn-cluster-16-a3",
+      "title": "GeneHarbor previews protein design platform in a synthetic briefing",
+      "summary": "Synthetic test article about GeneHarbor and protein design platform. GeneHarbor says the test target is 20% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Fictional Company Newsroom",
+      "sourceType": "company_announcement",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-16-a3",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-16-a3",
+      "topics": [
+        "Biotechnology"
+      ],
+      "entities": [
+        "GeneHarbor"
+      ],
+      "eventType": "Research",
+      "publishedAt": "2026-08-11T17:14:00+00:00",
+      "clusterId": "syn-cluster-16",
+      "importanceScore": 4.6,
+      "claims": [
+        "GeneHarbor says the test target is 20% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "GeneHarbor says the test target is 20% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-16"
+    },
+    {
+      "id": "syn-cluster-17-a1",
+      "title": "GeneHarbor expands protein design platform pilot after early test results",
+      "summary": "Synthetic test article about GeneHarbor and protein design platform. GeneHarbor says the test target is 35% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "SIV Lab Wire",
+      "sourceType": "secondary",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-17-a1",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-17-a1",
+      "topics": [
+        "Biotechnology"
+      ],
+      "entities": [
+        "GeneHarbor"
+      ],
+      "eventType": "Research",
+      "publishedAt": "2026-08-11T15:00:00+00:00",
+      "clusterId": "syn-cluster-17",
+      "importanceScore": 4.9,
+      "claims": [
+        "GeneHarbor says the test target is 35% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "GeneHarbor says the test target is 35% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-17"
+    },
+    {
+      "id": "syn-cluster-17-a2",
+      "title": "GeneHarbor reports protein design platform pilot after early test results",
+      "summary": "Synthetic test article about GeneHarbor and protein design platform. The pilot includes 5 synthetic partner sites. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Synthetic Research Desk",
+      "sourceType": "research",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-17-a2",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-17-a2",
+      "topics": [
+        "Biotechnology"
+      ],
+      "entities": [
+        "GeneHarbor"
+      ],
+      "eventType": "Research",
+      "publishedAt": "2026-08-11T14:37:00+00:00",
+      "clusterId": "syn-cluster-17",
+      "importanceScore": 5.1,
+      "claims": [
+        "The pilot includes 5 synthetic partner sites."
+      ],
+      "factualClaims": [
+        "The pilot includes 5 synthetic partner sites."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-17"
+    },
+    {
+      "id": "syn-cluster-17-a3",
+      "title": "GeneHarbor expands protein design platform pilot after early test results",
+      "summary": "Synthetic test article about GeneHarbor and protein design platform. GeneHarbor says the test target is 35% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Fictional Company Newsroom",
+      "sourceType": "company_announcement",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-17-a3",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-17-a3",
+      "topics": [
+        "Biotechnology"
+      ],
+      "entities": [
+        "GeneHarbor"
+      ],
+      "eventType": "Research",
+      "publishedAt": "2026-08-11T14:14:00+00:00",
+      "clusterId": "syn-cluster-17",
+      "importanceScore": 5.3,
+      "claims": [
+        "GeneHarbor says the test target is 35% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "GeneHarbor says the test target is 35% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-17"
+    },
+    {
+      "id": "syn-cluster-18-a1",
+      "title": "GeneHarbor delays broad rollout of protein design platform while validation continues",
+      "summary": "Synthetic test article about GeneHarbor and protein design platform. GeneHarbor says the test target is 50% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "SIV Lab Wire",
+      "sourceType": "secondary",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-18-a1",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-18-a1",
+      "topics": [
+        "Biotechnology"
+      ],
+      "entities": [
+        "GeneHarbor"
+      ],
+      "eventType": "Research",
+      "publishedAt": "2026-08-11T12:00:00+00:00",
+      "clusterId": "syn-cluster-18",
+      "importanceScore": 5.6,
+      "claims": [
+        "GeneHarbor says the test target is 50% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "GeneHarbor says the test target is 50% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-18"
+    },
+    {
+      "id": "syn-cluster-18-a2",
+      "title": "GeneHarbor confirms delay broad rollout of protein design platform while validation continues",
+      "summary": "Synthetic test article about GeneHarbor and protein design platform. The pilot includes 7 synthetic partner sites. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Synthetic Research Desk",
+      "sourceType": "research",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-18-a2",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-18-a2",
+      "topics": [
+        "Biotechnology"
+      ],
+      "entities": [
+        "GeneHarbor"
+      ],
+      "eventType": "Research",
+      "publishedAt": "2026-08-11T11:37:00+00:00",
+      "clusterId": "syn-cluster-18",
+      "importanceScore": 5.8,
+      "claims": [
+        "The pilot includes 7 synthetic partner sites."
+      ],
+      "factualClaims": [
+        "The pilot includes 7 synthetic partner sites."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-18"
+    },
+    {
+      "id": "syn-cluster-18-a3",
+      "title": "GeneHarbor delays broad rollout of protein design platform while validation continues",
+      "summary": "Synthetic test article about GeneHarbor and protein design platform. GeneHarbor says the test target is 50% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Fictional Company Newsroom",
+      "sourceType": "company_announcement",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-18-a3",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-18-a3",
+      "topics": [
+        "Biotechnology"
+      ],
+      "entities": [
+        "GeneHarbor"
+      ],
+      "eventType": "Research",
+      "publishedAt": "2026-08-11T11:14:00+00:00",
+      "clusterId": "syn-cluster-18",
+      "importanceScore": 6.0,
+      "claims": [
+        "GeneHarbor says the test target is 50% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "GeneHarbor says the test target is 50% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-18"
+    },
+    {
+      "id": "syn-cluster-19-a1",
+      "title": "OrbitalWeave previews reusable transfer vehicle with a new efficiency target",
+      "summary": "Synthetic test article about OrbitalWeave and reusable transfer vehicle. OrbitalWeave says the test target is 20% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "SIV Lab Wire",
+      "sourceType": "secondary",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-19-a1",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-19-a1",
+      "topics": [
+        "Space Technology"
+      ],
+      "entities": [
+        "OrbitalWeave"
+      ],
+      "eventType": "Funding",
+      "publishedAt": "2026-08-11T09:00:00+00:00",
+      "clusterId": "syn-cluster-19",
+      "importanceScore": 4.2,
+      "claims": [
+        "OrbitalWeave says the test target is 20% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "OrbitalWeave says the test target is 20% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-19"
+    },
+    {
+      "id": "syn-cluster-19-a2",
+      "title": "OrbitalWeave details reusable transfer vehicle with a new efficiency target",
+      "summary": "Synthetic test article about OrbitalWeave and reusable transfer vehicle. The pilot includes 3 synthetic partner sites. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Synthetic Research Desk",
+      "sourceType": "research",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-19-a2",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-19-a2",
+      "topics": [
+        "Space Technology"
+      ],
+      "entities": [
+        "OrbitalWeave"
+      ],
+      "eventType": "Funding",
+      "publishedAt": "2026-08-11T08:37:00+00:00",
+      "clusterId": "syn-cluster-19",
+      "importanceScore": 4.4,
+      "claims": [
+        "The pilot includes 3 synthetic partner sites."
+      ],
+      "factualClaims": [
+        "The pilot includes 3 synthetic partner sites."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-19"
+    },
+    {
+      "id": "syn-cluster-19-a3",
+      "title": "OrbitalWeave previews reusable transfer vehicle in a synthetic briefing",
+      "summary": "Synthetic test article about OrbitalWeave and reusable transfer vehicle. OrbitalWeave says the test target is 20% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Fictional Company Newsroom",
+      "sourceType": "company_announcement",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-19-a3",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-19-a3",
+      "topics": [
+        "Space Technology"
+      ],
+      "entities": [
+        "OrbitalWeave"
+      ],
+      "eventType": "Funding",
+      "publishedAt": "2026-08-11T08:14:00+00:00",
+      "clusterId": "syn-cluster-19",
+      "importanceScore": 4.6,
+      "claims": [
+        "OrbitalWeave says the test target is 20% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "OrbitalWeave says the test target is 20% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-19"
+    },
+    {
+      "id": "syn-cluster-20-a1",
+      "title": "OrbitalWeave expands reusable transfer vehicle pilot after early test results",
+      "summary": "Synthetic test article about OrbitalWeave and reusable transfer vehicle. OrbitalWeave says the test target is 35% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "SIV Lab Wire",
+      "sourceType": "secondary",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-20-a1",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-20-a1",
+      "topics": [
+        "Space Technology"
+      ],
+      "entities": [
+        "OrbitalWeave"
+      ],
+      "eventType": "Funding",
+      "publishedAt": "2026-08-11T06:00:00+00:00",
+      "clusterId": "syn-cluster-20",
+      "importanceScore": 4.9,
+      "claims": [
+        "OrbitalWeave says the test target is 35% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "OrbitalWeave says the test target is 35% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-20"
+    },
+    {
+      "id": "syn-cluster-20-a2",
+      "title": "OrbitalWeave reports reusable transfer vehicle pilot after early test results",
+      "summary": "Synthetic test article about OrbitalWeave and reusable transfer vehicle. The pilot includes 5 synthetic partner sites. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Synthetic Research Desk",
+      "sourceType": "research",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-20-a2",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-20-a2",
+      "topics": [
+        "Space Technology"
+      ],
+      "entities": [
+        "OrbitalWeave"
+      ],
+      "eventType": "Funding",
+      "publishedAt": "2026-08-11T05:37:00+00:00",
+      "clusterId": "syn-cluster-20",
+      "importanceScore": 5.1,
+      "claims": [
+        "The pilot includes 5 synthetic partner sites."
+      ],
+      "factualClaims": [
+        "The pilot includes 5 synthetic partner sites."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-20"
+    },
+    {
+      "id": "syn-cluster-20-a3",
+      "title": "OrbitalWeave expands reusable transfer vehicle pilot after early test results",
+      "summary": "Synthetic test article about OrbitalWeave and reusable transfer vehicle. OrbitalWeave says the test target is 35% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Fictional Company Newsroom",
+      "sourceType": "company_announcement",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-20-a3",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-20-a3",
+      "topics": [
+        "Space Technology"
+      ],
+      "entities": [
+        "OrbitalWeave"
+      ],
+      "eventType": "Funding",
+      "publishedAt": "2026-08-11T05:14:00+00:00",
+      "clusterId": "syn-cluster-20",
+      "importanceScore": 5.3,
+      "claims": [
+        "OrbitalWeave says the test target is 35% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "OrbitalWeave says the test target is 35% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-20"
+    },
+    {
+      "id": "syn-cluster-21-a1",
+      "title": "OrbitalWeave delays broad rollout of reusable transfer vehicle while validation continues",
+      "summary": "Synthetic test article about OrbitalWeave and reusable transfer vehicle. OrbitalWeave says the test target is 50% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "SIV Lab Wire",
+      "sourceType": "secondary",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-21-a1",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-21-a1",
+      "topics": [
+        "Space Technology"
+      ],
+      "entities": [
+        "OrbitalWeave"
+      ],
+      "eventType": "Funding",
+      "publishedAt": "2026-08-11T03:00:00+00:00",
+      "clusterId": "syn-cluster-21",
+      "importanceScore": 5.6,
+      "claims": [
+        "OrbitalWeave says the test target is 50% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "OrbitalWeave says the test target is 50% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-21"
+    },
+    {
+      "id": "syn-cluster-21-a2",
+      "title": "OrbitalWeave confirms delay broad rollout of reusable transfer vehicle while validation continues",
+      "summary": "Synthetic test article about OrbitalWeave and reusable transfer vehicle. The pilot includes 7 synthetic partner sites. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Synthetic Research Desk",
+      "sourceType": "research",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-21-a2",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-21-a2",
+      "topics": [
+        "Space Technology"
+      ],
+      "entities": [
+        "OrbitalWeave"
+      ],
+      "eventType": "Funding",
+      "publishedAt": "2026-08-11T02:37:00+00:00",
+      "clusterId": "syn-cluster-21",
+      "importanceScore": 5.8,
+      "claims": [
+        "The pilot includes 7 synthetic partner sites."
+      ],
+      "factualClaims": [
+        "The pilot includes 7 synthetic partner sites."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-21"
+    },
+    {
+      "id": "syn-cluster-21-a3",
+      "title": "OrbitalWeave delays broad rollout of reusable transfer vehicle while validation continues",
+      "summary": "Synthetic test article about OrbitalWeave and reusable transfer vehicle. OrbitalWeave says the test target is 50% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Fictional Company Newsroom",
+      "sourceType": "company_announcement",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-21-a3",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-21-a3",
+      "topics": [
+        "Space Technology"
+      ],
+      "entities": [
+        "OrbitalWeave"
+      ],
+      "eventType": "Funding",
+      "publishedAt": "2026-08-11T02:14:00+00:00",
+      "clusterId": "syn-cluster-21",
+      "importanceScore": 6.0,
+      "claims": [
+        "OrbitalWeave says the test target is 50% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "OrbitalWeave says the test target is 50% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-21"
+    },
+    {
+      "id": "syn-cluster-22-a1",
+      "title": "CodeHarbor previews AI code review engine with a new efficiency target",
+      "summary": "Synthetic test article about CodeHarbor and AI code review engine. CodeHarbor says the test target is 20% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "SIV Lab Wire",
+      "sourceType": "secondary",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-22-a1",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-22-a1",
+      "topics": [
+        "Developer Tools"
+      ],
+      "entities": [
+        "CodeHarbor"
+      ],
+      "eventType": "Product Launch",
+      "publishedAt": "2026-08-11T00:00:00+00:00",
+      "clusterId": "syn-cluster-22",
+      "importanceScore": 4.2,
+      "claims": [
+        "CodeHarbor says the test target is 20% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "CodeHarbor says the test target is 20% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-22"
+    },
+    {
+      "id": "syn-cluster-22-a2",
+      "title": "CodeHarbor details AI code review engine with a new efficiency target",
+      "summary": "Synthetic test article about CodeHarbor and AI code review engine. The pilot includes 3 synthetic partner sites. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Synthetic Research Desk",
+      "sourceType": "research",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-22-a2",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-22-a2",
+      "topics": [
+        "Developer Tools"
+      ],
+      "entities": [
+        "CodeHarbor"
+      ],
+      "eventType": "Product Launch",
+      "publishedAt": "2026-08-10T23:37:00+00:00",
+      "clusterId": "syn-cluster-22",
+      "importanceScore": 4.4,
+      "claims": [
+        "The pilot includes 3 synthetic partner sites."
+      ],
+      "factualClaims": [
+        "The pilot includes 3 synthetic partner sites."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-22"
+    },
+    {
+      "id": "syn-cluster-22-a3",
+      "title": "CodeHarbor previews AI code review engine in a synthetic briefing",
+      "summary": "Synthetic test article about CodeHarbor and AI code review engine. CodeHarbor says the test target is 20% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Fictional Company Newsroom",
+      "sourceType": "company_announcement",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-22-a3",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-22-a3",
+      "topics": [
+        "Developer Tools"
+      ],
+      "entities": [
+        "CodeHarbor"
+      ],
+      "eventType": "Product Launch",
+      "publishedAt": "2026-08-10T23:14:00+00:00",
+      "clusterId": "syn-cluster-22",
+      "importanceScore": 4.6,
+      "claims": [
+        "CodeHarbor says the test target is 20% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "CodeHarbor says the test target is 20% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-22"
+    },
+    {
+      "id": "syn-cluster-23-a1",
+      "title": "CodeHarbor expands AI code review engine pilot after early test results",
+      "summary": "Synthetic test article about CodeHarbor and AI code review engine. CodeHarbor says the test target is 35% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "SIV Lab Wire",
+      "sourceType": "secondary",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-23-a1",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-23-a1",
+      "topics": [
+        "Developer Tools"
+      ],
+      "entities": [
+        "CodeHarbor"
+      ],
+      "eventType": "Product Launch",
+      "publishedAt": "2026-08-10T21:00:00+00:00",
+      "clusterId": "syn-cluster-23",
+      "importanceScore": 4.9,
+      "claims": [
+        "CodeHarbor says the test target is 35% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "CodeHarbor says the test target is 35% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-23"
+    },
+    {
+      "id": "syn-cluster-23-a2",
+      "title": "CodeHarbor reports AI code review engine pilot after early test results",
+      "summary": "Synthetic test article about CodeHarbor and AI code review engine. The pilot includes 5 synthetic partner sites. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Synthetic Research Desk",
+      "sourceType": "research",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-23-a2",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-23-a2",
+      "topics": [
+        "Developer Tools"
+      ],
+      "entities": [
+        "CodeHarbor"
+      ],
+      "eventType": "Product Launch",
+      "publishedAt": "2026-08-10T20:37:00+00:00",
+      "clusterId": "syn-cluster-23",
+      "importanceScore": 5.1,
+      "claims": [
+        "The pilot includes 5 synthetic partner sites."
+      ],
+      "factualClaims": [
+        "The pilot includes 5 synthetic partner sites."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-23"
+    },
+    {
+      "id": "syn-cluster-23-a3",
+      "title": "CodeHarbor expands AI code review engine pilot after early test results",
+      "summary": "Synthetic test article about CodeHarbor and AI code review engine. CodeHarbor says the test target is 35% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Fictional Company Newsroom",
+      "sourceType": "company_announcement",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-23-a3",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-23-a3",
+      "topics": [
+        "Developer Tools"
+      ],
+      "entities": [
+        "CodeHarbor"
+      ],
+      "eventType": "Product Launch",
+      "publishedAt": "2026-08-10T20:14:00+00:00",
+      "clusterId": "syn-cluster-23",
+      "importanceScore": 5.3,
+      "claims": [
+        "CodeHarbor says the test target is 35% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "CodeHarbor says the test target is 35% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-23"
+    },
+    {
+      "id": "syn-cluster-24-a1",
+      "title": "CodeHarbor delays broad rollout of AI code review engine while validation continues",
+      "summary": "Synthetic test article about CodeHarbor and AI code review engine. CodeHarbor says the test target is 50% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "SIV Lab Wire",
+      "sourceType": "secondary",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-24-a1",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-24-a1",
+      "topics": [
+        "Developer Tools"
+      ],
+      "entities": [
+        "CodeHarbor"
+      ],
+      "eventType": "Product Launch",
+      "publishedAt": "2026-08-10T18:00:00+00:00",
+      "clusterId": "syn-cluster-24",
+      "importanceScore": 5.6,
+      "claims": [
+        "CodeHarbor says the test target is 50% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "CodeHarbor says the test target is 50% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-24"
+    },
+    {
+      "id": "syn-cluster-24-a2",
+      "title": "CodeHarbor confirms delay broad rollout of AI code review engine while validation continues",
+      "summary": "Synthetic test article about CodeHarbor and AI code review engine. The pilot includes 7 synthetic partner sites. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Synthetic Research Desk",
+      "sourceType": "research",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-24-a2",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-24-a2",
+      "topics": [
+        "Developer Tools"
+      ],
+      "entities": [
+        "CodeHarbor"
+      ],
+      "eventType": "Product Launch",
+      "publishedAt": "2026-08-10T17:37:00+00:00",
+      "clusterId": "syn-cluster-24",
+      "importanceScore": 5.8,
+      "claims": [
+        "The pilot includes 7 synthetic partner sites."
+      ],
+      "factualClaims": [
+        "The pilot includes 7 synthetic partner sites."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-24"
+    },
+    {
+      "id": "syn-cluster-24-a3",
+      "title": "CodeHarbor delays broad rollout of AI code review engine while validation continues",
+      "summary": "Synthetic test article about CodeHarbor and AI code review engine. CodeHarbor says the test target is 50% better than its prior internal baseline. This content is fictional and exists only for ShiftInView validation.",
+      "sourceName": "Fictional Company Newsroom",
+      "sourceType": "company_announcement",
+      "sourceUrl": "https://example.invalid/shiftinview/syn-cluster-24-a3",
+      "canonicalUrl": "https://example.invalid/shiftinview/syn-cluster-24-a3",
+      "topics": [
+        "Developer Tools"
+      ],
+      "entities": [
+        "CodeHarbor"
+      ],
+      "eventType": "Product Launch",
+      "publishedAt": "2026-08-10T17:14:00+00:00",
+      "clusterId": "syn-cluster-24",
+      "importanceScore": 6.0,
+      "claims": [
+        "CodeHarbor says the test target is 50% better than its prior internal baseline."
+      ],
+      "factualClaims": [
+        "CodeHarbor says the test target is 50% better than its prior internal baseline."
+      ],
+      "_synthetic": true,
+      "expectedClusterKey": "syn-cluster-24"
+    }
+  ],
+  "articleInsights": [
+    {
+      "id": "syn-cluster-01-a3",
+      "whatHappened": "NebulaCore previews AI accelerator with a new efficiency target.",
+      "whyItMatters": "This synthetic scenario tests whether ShiftInView can explain a ai infrastructure development without overstating evidence.",
+      "whatChanges": "The expected test state for NebulaCore moved to synthetic stage 1.",
+      "whatToWatchNext": "Watch for an explicit primary-source validation artifact in the synthetic fixture.",
+      "evidenceArticleIds": [
+        "syn-cluster-01-a1",
+        "syn-cluster-01-a2",
+        "syn-cluster-01-a3"
+      ],
+      "confidence": 0.72,
+      "generatedBy": "synthetic-fixture",
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-02-a3",
+      "whatHappened": "NebulaCore expands AI accelerator pilot after early test results.",
+      "whyItMatters": "This synthetic scenario tests whether ShiftInView can explain a ai infrastructure development without overstating evidence.",
+      "whatChanges": "The expected test state for NebulaCore moved to synthetic stage 2.",
+      "whatToWatchNext": "Watch for an explicit primary-source validation artifact in the synthetic fixture.",
+      "evidenceArticleIds": [
+        "syn-cluster-02-a1",
+        "syn-cluster-02-a2",
+        "syn-cluster-02-a3"
+      ],
+      "confidence": 0.72,
+      "generatedBy": "synthetic-fixture",
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-03-a3",
+      "whatHappened": "NebulaCore delays broad rollout of AI accelerator while validation continues.",
+      "whyItMatters": "This synthetic scenario tests whether ShiftInView can explain a ai infrastructure development without overstating evidence.",
+      "whatChanges": "The expected test state for NebulaCore moved to synthetic stage 3.",
+      "whatToWatchNext": "Watch for an explicit primary-source validation artifact in the synthetic fixture.",
+      "evidenceArticleIds": [
+        "syn-cluster-03-a1",
+        "syn-cluster-03-a2",
+        "syn-cluster-03-a3"
+      ],
+      "confidence": 0.72,
+      "generatedBy": "synthetic-fixture",
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-04-a3",
+      "whatHappened": "AtlasForge previews warehouse humanoid with a new efficiency target.",
+      "whyItMatters": "This synthetic scenario tests whether ShiftInView can explain a robotics development without overstating evidence.",
+      "whatChanges": "The expected test state for AtlasForge moved to synthetic stage 1.",
+      "whatToWatchNext": "Watch for an explicit primary-source validation artifact in the synthetic fixture.",
+      "evidenceArticleIds": [
+        "syn-cluster-04-a1",
+        "syn-cluster-04-a2",
+        "syn-cluster-04-a3"
+      ],
+      "confidence": 0.72,
+      "generatedBy": "synthetic-fixture",
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-05-a3",
+      "whatHappened": "AtlasForge expands warehouse humanoid pilot after early test results.",
+      "whyItMatters": "This synthetic scenario tests whether ShiftInView can explain a robotics development without overstating evidence.",
+      "whatChanges": "The expected test state for AtlasForge moved to synthetic stage 2.",
+      "whatToWatchNext": "Watch for an explicit primary-source validation artifact in the synthetic fixture.",
+      "evidenceArticleIds": [
+        "syn-cluster-05-a1",
+        "syn-cluster-05-a2",
+        "syn-cluster-05-a3"
+      ],
+      "confidence": 0.72,
+      "generatedBy": "synthetic-fixture",
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-06-a3",
+      "whatHappened": "AtlasForge delays broad rollout of warehouse humanoid while validation continues.",
+      "whyItMatters": "This synthetic scenario tests whether ShiftInView can explain a robotics development without overstating evidence.",
+      "whatChanges": "The expected test state for AtlasForge moved to synthetic stage 3.",
+      "whatToWatchNext": "Watch for an explicit primary-source validation artifact in the synthetic fixture.",
+      "evidenceArticleIds": [
+        "syn-cluster-06-a1",
+        "syn-cluster-06-a2",
+        "syn-cluster-06-a3"
+      ],
+      "confidence": 0.72,
+      "generatedBy": "synthetic-fixture",
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-07-a3",
+      "whatHappened": "QubitRiver previews error-corrected processor with a new efficiency target.",
+      "whyItMatters": "This synthetic scenario tests whether ShiftInView can explain a quantum computing development without overstating evidence.",
+      "whatChanges": "The expected test state for QubitRiver moved to synthetic stage 1.",
+      "whatToWatchNext": "Watch for an explicit primary-source validation artifact in the synthetic fixture.",
+      "evidenceArticleIds": [
+        "syn-cluster-07-a1",
+        "syn-cluster-07-a2",
+        "syn-cluster-07-a3"
+      ],
+      "confidence": 0.72,
+      "generatedBy": "synthetic-fixture",
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-08-a3",
+      "whatHappened": "QubitRiver expands error-corrected processor pilot after early test results.",
+      "whyItMatters": "This synthetic scenario tests whether ShiftInView can explain a quantum computing development without overstating evidence.",
+      "whatChanges": "The expected test state for QubitRiver moved to synthetic stage 2.",
+      "whatToWatchNext": "Watch for an explicit primary-source validation artifact in the synthetic fixture.",
+      "evidenceArticleIds": [
+        "syn-cluster-08-a1",
+        "syn-cluster-08-a2",
+        "syn-cluster-08-a3"
+      ],
+      "confidence": 0.72,
+      "generatedBy": "synthetic-fixture",
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-09-a3",
+      "whatHappened": "QubitRiver delays broad rollout of error-corrected processor while validation continues.",
+      "whyItMatters": "This synthetic scenario tests whether ShiftInView can explain a quantum computing development without overstating evidence.",
+      "whatChanges": "The expected test state for QubitRiver moved to synthetic stage 3.",
+      "whatToWatchNext": "Watch for an explicit primary-source validation artifact in the synthetic fixture.",
+      "evidenceArticleIds": [
+        "syn-cluster-09-a1",
+        "syn-cluster-09-a2",
+        "syn-cluster-09-a3"
+      ],
+      "confidence": 0.72,
+      "generatedBy": "synthetic-fixture",
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-10-a3",
+      "whatHappened": "CipherLoom previews zero-trust gateway with a new efficiency target.",
+      "whyItMatters": "This synthetic scenario tests whether ShiftInView can explain a cybersecurity development without overstating evidence.",
+      "whatChanges": "The expected test state for CipherLoom moved to synthetic stage 1.",
+      "whatToWatchNext": "Watch for an explicit primary-source validation artifact in the synthetic fixture.",
+      "evidenceArticleIds": [
+        "syn-cluster-10-a1",
+        "syn-cluster-10-a2",
+        "syn-cluster-10-a3"
+      ],
+      "confidence": 0.72,
+      "generatedBy": "synthetic-fixture",
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-11-a3",
+      "whatHappened": "CipherLoom expands zero-trust gateway pilot after early test results.",
+      "whyItMatters": "This synthetic scenario tests whether ShiftInView can explain a cybersecurity development without overstating evidence.",
+      "whatChanges": "The expected test state for CipherLoom moved to synthetic stage 2.",
+      "whatToWatchNext": "Watch for an explicit primary-source validation artifact in the synthetic fixture.",
+      "evidenceArticleIds": [
+        "syn-cluster-11-a1",
+        "syn-cluster-11-a2",
+        "syn-cluster-11-a3"
+      ],
+      "confidence": 0.72,
+      "generatedBy": "synthetic-fixture",
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-12-a3",
+      "whatHappened": "CipherLoom delays broad rollout of zero-trust gateway while validation continues.",
+      "whyItMatters": "This synthetic scenario tests whether ShiftInView can explain a cybersecurity development without overstating evidence.",
+      "whatChanges": "The expected test state for CipherLoom moved to synthetic stage 3.",
+      "whatToWatchNext": "Watch for an explicit primary-source validation artifact in the synthetic fixture.",
+      "evidenceArticleIds": [
+        "syn-cluster-12-a1",
+        "syn-cluster-12-a2",
+        "syn-cluster-12-a3"
+      ],
+      "confidence": 0.72,
+      "generatedBy": "synthetic-fixture",
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-13-a3",
+      "whatHappened": "ThermaGrid previews industrial heat battery with a new efficiency target.",
+      "whyItMatters": "This synthetic scenario tests whether ShiftInView can explain a climate tech development without overstating evidence.",
+      "whatChanges": "The expected test state for ThermaGrid moved to synthetic stage 1.",
+      "whatToWatchNext": "Watch for an explicit primary-source validation artifact in the synthetic fixture.",
+      "evidenceArticleIds": [
+        "syn-cluster-13-a1",
+        "syn-cluster-13-a2",
+        "syn-cluster-13-a3"
+      ],
+      "confidence": 0.72,
+      "generatedBy": "synthetic-fixture",
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-14-a3",
+      "whatHappened": "ThermaGrid expands industrial heat battery pilot after early test results.",
+      "whyItMatters": "This synthetic scenario tests whether ShiftInView can explain a climate tech development without overstating evidence.",
+      "whatChanges": "The expected test state for ThermaGrid moved to synthetic stage 2.",
+      "whatToWatchNext": "Watch for an explicit primary-source validation artifact in the synthetic fixture.",
+      "evidenceArticleIds": [
+        "syn-cluster-14-a1",
+        "syn-cluster-14-a2",
+        "syn-cluster-14-a3"
+      ],
+      "confidence": 0.72,
+      "generatedBy": "synthetic-fixture",
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-15-a3",
+      "whatHappened": "ThermaGrid delays broad rollout of industrial heat battery while validation continues.",
+      "whyItMatters": "This synthetic scenario tests whether ShiftInView can explain a climate tech development without overstating evidence.",
+      "whatChanges": "The expected test state for ThermaGrid moved to synthetic stage 3.",
+      "whatToWatchNext": "Watch for an explicit primary-source validation artifact in the synthetic fixture.",
+      "evidenceArticleIds": [
+        "syn-cluster-15-a1",
+        "syn-cluster-15-a2",
+        "syn-cluster-15-a3"
+      ],
+      "confidence": 0.72,
+      "generatedBy": "synthetic-fixture",
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-16-a3",
+      "whatHappened": "GeneHarbor previews protein design platform with a new efficiency target.",
+      "whyItMatters": "This synthetic scenario tests whether ShiftInView can explain a biotechnology development without overstating evidence.",
+      "whatChanges": "The expected test state for GeneHarbor moved to synthetic stage 1.",
+      "whatToWatchNext": "Watch for an explicit primary-source validation artifact in the synthetic fixture.",
+      "evidenceArticleIds": [
+        "syn-cluster-16-a1",
+        "syn-cluster-16-a2",
+        "syn-cluster-16-a3"
+      ],
+      "confidence": 0.72,
+      "generatedBy": "synthetic-fixture",
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-17-a3",
+      "whatHappened": "GeneHarbor expands protein design platform pilot after early test results.",
+      "whyItMatters": "This synthetic scenario tests whether ShiftInView can explain a biotechnology development without overstating evidence.",
+      "whatChanges": "The expected test state for GeneHarbor moved to synthetic stage 2.",
+      "whatToWatchNext": "Watch for an explicit primary-source validation artifact in the synthetic fixture.",
+      "evidenceArticleIds": [
+        "syn-cluster-17-a1",
+        "syn-cluster-17-a2",
+        "syn-cluster-17-a3"
+      ],
+      "confidence": 0.72,
+      "generatedBy": "synthetic-fixture",
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-18-a3",
+      "whatHappened": "GeneHarbor delays broad rollout of protein design platform while validation continues.",
+      "whyItMatters": "This synthetic scenario tests whether ShiftInView can explain a biotechnology development without overstating evidence.",
+      "whatChanges": "The expected test state for GeneHarbor moved to synthetic stage 3.",
+      "whatToWatchNext": "Watch for an explicit primary-source validation artifact in the synthetic fixture.",
+      "evidenceArticleIds": [
+        "syn-cluster-18-a1",
+        "syn-cluster-18-a2",
+        "syn-cluster-18-a3"
+      ],
+      "confidence": 0.72,
+      "generatedBy": "synthetic-fixture",
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-19-a3",
+      "whatHappened": "OrbitalWeave previews reusable transfer vehicle with a new efficiency target.",
+      "whyItMatters": "This synthetic scenario tests whether ShiftInView can explain a space technology development without overstating evidence.",
+      "whatChanges": "The expected test state for OrbitalWeave moved to synthetic stage 1.",
+      "whatToWatchNext": "Watch for an explicit primary-source validation artifact in the synthetic fixture.",
+      "evidenceArticleIds": [
+        "syn-cluster-19-a1",
+        "syn-cluster-19-a2",
+        "syn-cluster-19-a3"
+      ],
+      "confidence": 0.72,
+      "generatedBy": "synthetic-fixture",
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-20-a3",
+      "whatHappened": "OrbitalWeave expands reusable transfer vehicle pilot after early test results.",
+      "whyItMatters": "This synthetic scenario tests whether ShiftInView can explain a space technology development without overstating evidence.",
+      "whatChanges": "The expected test state for OrbitalWeave moved to synthetic stage 2.",
+      "whatToWatchNext": "Watch for an explicit primary-source validation artifact in the synthetic fixture.",
+      "evidenceArticleIds": [
+        "syn-cluster-20-a1",
+        "syn-cluster-20-a2",
+        "syn-cluster-20-a3"
+      ],
+      "confidence": 0.72,
+      "generatedBy": "synthetic-fixture",
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-21-a3",
+      "whatHappened": "OrbitalWeave delays broad rollout of reusable transfer vehicle while validation continues.",
+      "whyItMatters": "This synthetic scenario tests whether ShiftInView can explain a space technology development without overstating evidence.",
+      "whatChanges": "The expected test state for OrbitalWeave moved to synthetic stage 3.",
+      "whatToWatchNext": "Watch for an explicit primary-source validation artifact in the synthetic fixture.",
+      "evidenceArticleIds": [
+        "syn-cluster-21-a1",
+        "syn-cluster-21-a2",
+        "syn-cluster-21-a3"
+      ],
+      "confidence": 0.72,
+      "generatedBy": "synthetic-fixture",
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-22-a3",
+      "whatHappened": "CodeHarbor previews AI code review engine with a new efficiency target.",
+      "whyItMatters": "This synthetic scenario tests whether ShiftInView can explain a developer tools development without overstating evidence.",
+      "whatChanges": "The expected test state for CodeHarbor moved to synthetic stage 1.",
+      "whatToWatchNext": "Watch for an explicit primary-source validation artifact in the synthetic fixture.",
+      "evidenceArticleIds": [
+        "syn-cluster-22-a1",
+        "syn-cluster-22-a2",
+        "syn-cluster-22-a3"
+      ],
+      "confidence": 0.72,
+      "generatedBy": "synthetic-fixture",
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-23-a3",
+      "whatHappened": "CodeHarbor expands AI code review engine pilot after early test results.",
+      "whyItMatters": "This synthetic scenario tests whether ShiftInView can explain a developer tools development without overstating evidence.",
+      "whatChanges": "The expected test state for CodeHarbor moved to synthetic stage 2.",
+      "whatToWatchNext": "Watch for an explicit primary-source validation artifact in the synthetic fixture.",
+      "evidenceArticleIds": [
+        "syn-cluster-23-a1",
+        "syn-cluster-23-a2",
+        "syn-cluster-23-a3"
+      ],
+      "confidence": 0.72,
+      "generatedBy": "synthetic-fixture",
+      "_synthetic": true
+    },
+    {
+      "id": "syn-cluster-24-a3",
+      "whatHappened": "CodeHarbor delays broad rollout of AI code review engine while validation continues.",
+      "whyItMatters": "This synthetic scenario tests whether ShiftInView can explain a developer tools development without overstating evidence.",
+      "whatChanges": "The expected test state for CodeHarbor moved to synthetic stage 3.",
+      "whatToWatchNext": "Watch for an explicit primary-source validation artifact in the synthetic fixture.",
+      "evidenceArticleIds": [
+        "syn-cluster-24-a1",
+        "syn-cluster-24-a2",
+        "syn-cluster-24-a3"
+      ],
+      "confidence": 0.72,
+      "generatedBy": "synthetic-fixture",
+      "_synthetic": true
+    }
+  ],
+  "publicProfiles": [
+    {
+      "uid": "syn-reader-01",
+      "displayName": "Lab Reader 1",
+      "handle": "labreader1",
+      "bio": "Synthetic ShiftInView test profile. No real person.",
+      "status": "active",
+      "followerCount": 0,
+      "followingCount": 2,
+      "publicShareCount": 1,
+      "_synthetic": true
+    },
+    {
+      "uid": "syn-reader-02",
+      "displayName": "Lab Reader 2",
+      "handle": "labreader2",
+      "bio": "Synthetic ShiftInView test profile. No real person.",
+      "status": "active",
+      "followerCount": 3,
+      "followingCount": 3,
+      "publicShareCount": 1,
+      "_synthetic": true
+    },
+    {
+      "uid": "syn-reader-03",
+      "displayName": "Lab Reader 3",
+      "handle": "labreader3",
+      "bio": "Synthetic ShiftInView test profile. No real person.",
+      "status": "active",
+      "followerCount": 6,
+      "followingCount": 4,
+      "publicShareCount": 1,
+      "_synthetic": true
+    },
+    {
+      "uid": "syn-reader-04",
+      "displayName": "Lab Reader 4",
+      "handle": "labreader4",
+      "bio": "Synthetic ShiftInView test profile. No real person.",
+      "status": "active",
+      "followerCount": 9,
+      "followingCount": 5,
+      "publicShareCount": 1,
+      "_synthetic": true
+    },
+    {
+      "uid": "syn-reader-05",
+      "displayName": "Lab Reader 5",
+      "handle": "labreader5",
+      "bio": "Synthetic ShiftInView test profile. No real person.",
+      "status": "active",
+      "followerCount": 1,
+      "followingCount": 6,
+      "publicShareCount": 1,
+      "_synthetic": true
+    },
+    {
+      "uid": "syn-reader-06",
+      "displayName": "Lab Reader 6",
+      "handle": "labreader6",
+      "bio": "Synthetic ShiftInView test profile. No real person.",
+      "status": "active",
+      "followerCount": 4,
+      "followingCount": 0,
+      "publicShareCount": 1,
+      "_synthetic": true
+    },
+    {
+      "uid": "syn-reader-07",
+      "displayName": "Lab Reader 7",
+      "handle": "labreader7",
+      "bio": "Synthetic ShiftInView test profile. No real person.",
+      "status": "active",
+      "followerCount": 7,
+      "followingCount": 1,
+      "publicShareCount": 1,
+      "_synthetic": true
+    },
+    {
+      "uid": "syn-reader-08",
+      "displayName": "Lab Reader 8",
+      "handle": "labreader8",
+      "bio": "Synthetic ShiftInView test profile. No real person.",
+      "status": "active",
+      "followerCount": 10,
+      "followingCount": 2,
+      "publicShareCount": 1,
+      "_synthetic": true
+    },
+    {
+      "uid": "syn-reader-09",
+      "displayName": "Lab Reader 9",
+      "handle": "labreader9",
+      "bio": "Synthetic ShiftInView test profile. No real person.",
+      "status": "active",
+      "followerCount": 2,
+      "followingCount": 3,
+      "publicShareCount": 1,
+      "_synthetic": true
+    },
+    {
+      "uid": "syn-reader-10",
+      "displayName": "Lab Reader 10",
+      "handle": "labreader10",
+      "bio": "Synthetic ShiftInView test profile. No real person.",
+      "status": "active",
+      "followerCount": 5,
+      "followingCount": 4,
+      "publicShareCount": 1,
+      "_synthetic": true
+    }
+  ],
+  "comments": [
+    {
+      "id": "syn-comment-01",
+      "clusterId": "syn-cluster-01",
+      "authorUid": "syn-reader-01",
+      "authorName": "Lab Reader 1",
+      "authorHandle": "labreader1",
+      "text": "Synthetic discussion note 1: I would watch the evidence gap before treating this as confirmed.",
+      "status": "active",
+      "createdAt": "2026-08-13T18:00:00+00:00",
+      "_synthetic": true
+    },
+    {
+      "id": "syn-comment-02",
+      "clusterId": "syn-cluster-03",
+      "authorUid": "syn-reader-02",
+      "authorName": "Lab Reader 2",
+      "authorHandle": "labreader2",
+      "text": "Synthetic discussion note 2: I would watch the evidence gap before treating this as confirmed.",
+      "status": "active",
+      "createdAt": "2026-08-13T17:49:00+00:00",
+      "_synthetic": true
+    },
+    {
+      "id": "syn-comment-03",
+      "clusterId": "syn-cluster-05",
+      "authorUid": "syn-reader-03",
+      "authorName": "Lab Reader 3",
+      "authorHandle": "labreader3",
+      "text": "Synthetic discussion note 3: I would watch the evidence gap before treating this as confirmed.",
+      "status": "active",
+      "createdAt": "2026-08-13T17:38:00+00:00",
+      "_synthetic": true
+    },
+    {
+      "id": "syn-comment-04",
+      "clusterId": "syn-cluster-07",
+      "authorUid": "syn-reader-04",
+      "authorName": "Lab Reader 4",
+      "authorHandle": "labreader4",
+      "text": "Synthetic discussion note 4: I would watch the evidence gap before treating this as confirmed.",
+      "status": "active",
+      "createdAt": "2026-08-13T17:27:00+00:00",
+      "_synthetic": true
+    },
+    {
+      "id": "syn-comment-05",
+      "clusterId": "syn-cluster-09",
+      "authorUid": "syn-reader-05",
+      "authorName": "Lab Reader 5",
+      "authorHandle": "labreader5",
+      "text": "Synthetic discussion note 5: I would watch the evidence gap before treating this as confirmed.",
+      "status": "active",
+      "createdAt": "2026-08-13T17:16:00+00:00",
+      "_synthetic": true
+    },
+    {
+      "id": "syn-comment-06",
+      "clusterId": "syn-cluster-11",
+      "authorUid": "syn-reader-06",
+      "authorName": "Lab Reader 6",
+      "authorHandle": "labreader6",
+      "text": "Synthetic discussion note 6: I would watch the evidence gap before treating this as confirmed.",
+      "status": "active",
+      "createdAt": "2026-08-13T17:05:00+00:00",
+      "_synthetic": true
+    },
+    {
+      "id": "syn-comment-07",
+      "clusterId": "syn-cluster-13",
+      "authorUid": "syn-reader-07",
+      "authorName": "Lab Reader 7",
+      "authorHandle": "labreader7",
+      "text": "Synthetic discussion note 7: I would watch the evidence gap before treating this as confirmed.",
+      "status": "active",
+      "createdAt": "2026-08-13T16:54:00+00:00",
+      "_synthetic": true
+    },
+    {
+      "id": "syn-comment-08",
+      "clusterId": "syn-cluster-15",
+      "authorUid": "syn-reader-08",
+      "authorName": "Lab Reader 8",
+      "authorHandle": "labreader8",
+      "text": "Synthetic discussion note 8: I would watch the evidence gap before treating this as confirmed.",
+      "status": "active",
+      "createdAt": "2026-08-13T16:43:00+00:00",
+      "_synthetic": true
+    },
+    {
+      "id": "syn-comment-09",
+      "clusterId": "syn-cluster-17",
+      "authorUid": "syn-reader-09",
+      "authorName": "Lab Reader 9",
+      "authorHandle": "labreader9",
+      "text": "Synthetic discussion note 9: I would watch the evidence gap before treating this as confirmed.",
+      "status": "active",
+      "createdAt": "2026-08-13T16:32:00+00:00",
+      "_synthetic": true
+    },
+    {
+      "id": "syn-comment-10",
+      "clusterId": "syn-cluster-19",
+      "authorUid": "syn-reader-10",
+      "authorName": "Lab Reader 10",
+      "authorHandle": "labreader10",
+      "text": "Synthetic discussion note 10: I would watch the evidence gap before treating this as confirmed.",
+      "status": "active",
+      "createdAt": "2026-08-13T16:21:00+00:00",
+      "_synthetic": true
+    }
+  ],
+  "publicShares": [
+    {
+      "id": "syn-share-01",
+      "uid": "syn-reader-01",
+      "clusterId": "syn-cluster-01",
+      "title": "NebulaCore previews AI accelerator with a new efficiency target",
+      "note": "Synthetic profile share for UI testing.",
+      "authorName": "Lab Reader 1",
+      "authorHandle": "labreader1",
+      "createdAt": "2026-08-13T18:00:00+00:00",
+      "_synthetic": true
+    },
+    {
+      "id": "syn-share-02",
+      "uid": "syn-reader-02",
+      "clusterId": "syn-cluster-03",
+      "title": "NebulaCore delays broad rollout of AI accelerator while validation continues",
+      "note": "Synthetic profile share for UI testing.",
+      "authorName": "Lab Reader 2",
+      "authorHandle": "labreader2",
+      "createdAt": "2026-08-13T17:47:00+00:00",
+      "_synthetic": true
+    },
+    {
+      "id": "syn-share-03",
+      "uid": "syn-reader-03",
+      "clusterId": "syn-cluster-05",
+      "title": "AtlasForge expands warehouse humanoid pilot after early test results",
+      "note": "Synthetic profile share for UI testing.",
+      "authorName": "Lab Reader 3",
+      "authorHandle": "labreader3",
+      "createdAt": "2026-08-13T17:34:00+00:00",
+      "_synthetic": true
+    },
+    {
+      "id": "syn-share-04",
+      "uid": "syn-reader-04",
+      "clusterId": "syn-cluster-07",
+      "title": "QubitRiver previews error-corrected processor with a new efficiency target",
+      "note": "Synthetic profile share for UI testing.",
+      "authorName": "Lab Reader 4",
+      "authorHandle": "labreader4",
+      "createdAt": "2026-08-13T17:21:00+00:00",
+      "_synthetic": true
+    },
+    {
+      "id": "syn-share-05",
+      "uid": "syn-reader-05",
+      "clusterId": "syn-cluster-09",
+      "title": "QubitRiver delays broad rollout of error-corrected processor while validation continues",
+      "note": "Synthetic profile share for UI testing.",
+      "authorName": "Lab Reader 5",
+      "authorHandle": "labreader5",
+      "createdAt": "2026-08-13T17:08:00+00:00",
+      "_synthetic": true
+    },
+    {
+      "id": "syn-share-06",
+      "uid": "syn-reader-06",
+      "clusterId": "syn-cluster-11",
+      "title": "CipherLoom expands zero-trust gateway pilot after early test results",
+      "note": "Synthetic profile share for UI testing.",
+      "authorName": "Lab Reader 6",
+      "authorHandle": "labreader6",
+      "createdAt": "2026-08-13T16:55:00+00:00",
+      "_synthetic": true
+    },
+    {
+      "id": "syn-share-07",
+      "uid": "syn-reader-07",
+      "clusterId": "syn-cluster-13",
+      "title": "ThermaGrid previews industrial heat battery with a new efficiency target",
+      "note": "Synthetic profile share for UI testing.",
+      "authorName": "Lab Reader 7",
+      "authorHandle": "labreader7",
+      "createdAt": "2026-08-13T16:42:00+00:00",
+      "_synthetic": true
+    },
+    {
+      "id": "syn-share-08",
+      "uid": "syn-reader-08",
+      "clusterId": "syn-cluster-15",
+      "title": "ThermaGrid delays broad rollout of industrial heat battery while validation continues",
+      "note": "Synthetic profile share for UI testing.",
+      "authorName": "Lab Reader 8",
+      "authorHandle": "labreader8",
+      "createdAt": "2026-08-13T16:29:00+00:00",
+      "_synthetic": true
+    },
+    {
+      "id": "syn-share-09",
+      "uid": "syn-reader-09",
+      "clusterId": "syn-cluster-17",
+      "title": "GeneHarbor expands protein design platform pilot after early test results",
+      "note": "Synthetic profile share for UI testing.",
+      "authorName": "Lab Reader 9",
+      "authorHandle": "labreader9",
+      "createdAt": "2026-08-13T16:16:00+00:00",
+      "_synthetic": true
+    },
+    {
+      "id": "syn-share-10",
+      "uid": "syn-reader-10",
+      "clusterId": "syn-cluster-19",
+      "title": "OrbitalWeave previews reusable transfer vehicle with a new efficiency target",
+      "note": "Synthetic profile share for UI testing.",
+      "authorName": "Lab Reader 10",
+      "authorHandle": "labreader10",
+      "createdAt": "2026-08-13T16:03:00+00:00",
+      "_synthetic": true
+    }
+  ],
+  "pairLabels": [
+    {
+      "id": "syn-cluster-01-positive",
+      "articleA": "syn-cluster-01-a1",
+      "articleB": "syn-cluster-01-a2",
+      "label": true,
+      "expectedClusterKey": "syn-cluster-01",
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-02-positive",
+      "articleA": "syn-cluster-02-a1",
+      "articleB": "syn-cluster-02-a2",
+      "label": true,
+      "expectedClusterKey": "syn-cluster-02",
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-03-positive",
+      "articleA": "syn-cluster-03-a1",
+      "articleB": "syn-cluster-03-a2",
+      "label": true,
+      "expectedClusterKey": "syn-cluster-03",
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-04-positive",
+      "articleA": "syn-cluster-04-a1",
+      "articleB": "syn-cluster-04-a2",
+      "label": true,
+      "expectedClusterKey": "syn-cluster-04",
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-05-positive",
+      "articleA": "syn-cluster-05-a1",
+      "articleB": "syn-cluster-05-a2",
+      "label": true,
+      "expectedClusterKey": "syn-cluster-05",
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-06-positive",
+      "articleA": "syn-cluster-06-a1",
+      "articleB": "syn-cluster-06-a2",
+      "label": true,
+      "expectedClusterKey": "syn-cluster-06",
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-07-positive",
+      "articleA": "syn-cluster-07-a1",
+      "articleB": "syn-cluster-07-a2",
+      "label": true,
+      "expectedClusterKey": "syn-cluster-07",
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-08-positive",
+      "articleA": "syn-cluster-08-a1",
+      "articleB": "syn-cluster-08-a2",
+      "label": true,
+      "expectedClusterKey": "syn-cluster-08",
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-09-positive",
+      "articleA": "syn-cluster-09-a1",
+      "articleB": "syn-cluster-09-a2",
+      "label": true,
+      "expectedClusterKey": "syn-cluster-09",
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-10-positive",
+      "articleA": "syn-cluster-10-a1",
+      "articleB": "syn-cluster-10-a2",
+      "label": true,
+      "expectedClusterKey": "syn-cluster-10",
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-11-positive",
+      "articleA": "syn-cluster-11-a1",
+      "articleB": "syn-cluster-11-a2",
+      "label": true,
+      "expectedClusterKey": "syn-cluster-11",
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-12-positive",
+      "articleA": "syn-cluster-12-a1",
+      "articleB": "syn-cluster-12-a2",
+      "label": true,
+      "expectedClusterKey": "syn-cluster-12",
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-13-positive",
+      "articleA": "syn-cluster-13-a1",
+      "articleB": "syn-cluster-13-a2",
+      "label": true,
+      "expectedClusterKey": "syn-cluster-13",
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-14-positive",
+      "articleA": "syn-cluster-14-a1",
+      "articleB": "syn-cluster-14-a2",
+      "label": true,
+      "expectedClusterKey": "syn-cluster-14",
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-15-positive",
+      "articleA": "syn-cluster-15-a1",
+      "articleB": "syn-cluster-15-a2",
+      "label": true,
+      "expectedClusterKey": "syn-cluster-15",
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-16-positive",
+      "articleA": "syn-cluster-16-a1",
+      "articleB": "syn-cluster-16-a2",
+      "label": true,
+      "expectedClusterKey": "syn-cluster-16",
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-17-positive",
+      "articleA": "syn-cluster-17-a1",
+      "articleB": "syn-cluster-17-a2",
+      "label": true,
+      "expectedClusterKey": "syn-cluster-17",
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-18-positive",
+      "articleA": "syn-cluster-18-a1",
+      "articleB": "syn-cluster-18-a2",
+      "label": true,
+      "expectedClusterKey": "syn-cluster-18",
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-19-positive",
+      "articleA": "syn-cluster-19-a1",
+      "articleB": "syn-cluster-19-a2",
+      "label": true,
+      "expectedClusterKey": "syn-cluster-19",
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-20-positive",
+      "articleA": "syn-cluster-20-a1",
+      "articleB": "syn-cluster-20-a2",
+      "label": true,
+      "expectedClusterKey": "syn-cluster-20",
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-21-positive",
+      "articleA": "syn-cluster-21-a1",
+      "articleB": "syn-cluster-21-a2",
+      "label": true,
+      "expectedClusterKey": "syn-cluster-21",
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-22-positive",
+      "articleA": "syn-cluster-22-a1",
+      "articleB": "syn-cluster-22-a2",
+      "label": true,
+      "expectedClusterKey": "syn-cluster-22",
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-23-positive",
+      "articleA": "syn-cluster-23-a1",
+      "articleB": "syn-cluster-23-a2",
+      "label": true,
+      "expectedClusterKey": "syn-cluster-23",
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-24-positive",
+      "articleA": "syn-cluster-24-a1",
+      "articleB": "syn-cluster-24-a2",
+      "label": true,
+      "expectedClusterKey": "syn-cluster-24",
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-01-negative",
+      "articleA": "syn-cluster-01-a1",
+      "articleB": "syn-cluster-04-a1",
+      "label": false,
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-02-negative",
+      "articleA": "syn-cluster-02-a1",
+      "articleB": "syn-cluster-05-a1",
+      "label": false,
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-03-negative",
+      "articleA": "syn-cluster-03-a1",
+      "articleB": "syn-cluster-06-a1",
+      "label": false,
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-04-negative",
+      "articleA": "syn-cluster-04-a1",
+      "articleB": "syn-cluster-07-a1",
+      "label": false,
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-05-negative",
+      "articleA": "syn-cluster-05-a1",
+      "articleB": "syn-cluster-08-a1",
+      "label": false,
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-06-negative",
+      "articleA": "syn-cluster-06-a1",
+      "articleB": "syn-cluster-09-a1",
+      "label": false,
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-07-negative",
+      "articleA": "syn-cluster-07-a1",
+      "articleB": "syn-cluster-10-a1",
+      "label": false,
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-08-negative",
+      "articleA": "syn-cluster-08-a1",
+      "articleB": "syn-cluster-11-a1",
+      "label": false,
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-09-negative",
+      "articleA": "syn-cluster-09-a1",
+      "articleB": "syn-cluster-12-a1",
+      "label": false,
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-10-negative",
+      "articleA": "syn-cluster-10-a1",
+      "articleB": "syn-cluster-13-a1",
+      "label": false,
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-11-negative",
+      "articleA": "syn-cluster-11-a1",
+      "articleB": "syn-cluster-14-a1",
+      "label": false,
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-12-negative",
+      "articleA": "syn-cluster-12-a1",
+      "articleB": "syn-cluster-15-a1",
+      "label": false,
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-13-negative",
+      "articleA": "syn-cluster-13-a1",
+      "articleB": "syn-cluster-16-a1",
+      "label": false,
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-14-negative",
+      "articleA": "syn-cluster-14-a1",
+      "articleB": "syn-cluster-17-a1",
+      "label": false,
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-15-negative",
+      "articleA": "syn-cluster-15-a1",
+      "articleB": "syn-cluster-18-a1",
+      "label": false,
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-16-negative",
+      "articleA": "syn-cluster-16-a1",
+      "articleB": "syn-cluster-19-a1",
+      "label": false,
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-17-negative",
+      "articleA": "syn-cluster-17-a1",
+      "articleB": "syn-cluster-20-a1",
+      "label": false,
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-18-negative",
+      "articleA": "syn-cluster-18-a1",
+      "articleB": "syn-cluster-21-a1",
+      "label": false,
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-19-negative",
+      "articleA": "syn-cluster-19-a1",
+      "articleB": "syn-cluster-22-a1",
+      "label": false,
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-20-negative",
+      "articleA": "syn-cluster-20-a1",
+      "articleB": "syn-cluster-23-a1",
+      "label": false,
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-21-negative",
+      "articleA": "syn-cluster-21-a1",
+      "articleB": "syn-cluster-24-a1",
+      "label": false,
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-22-negative",
+      "articleA": "syn-cluster-22-a1",
+      "articleB": "syn-cluster-01-a1",
+      "label": false,
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-23-negative",
+      "articleA": "syn-cluster-23-a1",
+      "articleB": "syn-cluster-02-a1",
+      "label": false,
+      "synthetic": true
+    },
+    {
+      "id": "syn-cluster-24-negative",
+      "articleA": "syn-cluster-24-a1",
+      "articleB": "syn-cluster-03-a1",
+      "label": false,
+      "synthetic": true
+    }
+  ]
+}

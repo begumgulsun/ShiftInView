@@ -1,0 +1,343 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isSelf(uid) {
+      return signedIn() && request.auth.uid == uid;
+    }
+
+    function collectionReadable(ownerUid, collectionId) {
+      let parent = get(/databases/$(database)/documents/users/$(ownerUid)/collections/$(collectionId));
+      return isSelf(ownerUid)
+        || (signedIn()
+          && parent.data.keys().hasAny(['visibility'])
+          && parent.data.visibility == 'public')
+        || (signedIn()
+          && parent.data.keys().hasAny(['collaboratorUids'])
+          && parent.data.collaboratorUids is list
+          && request.auth.uid in parent.data.collaboratorUids);
+    }
+
+    function collectionEditable(ownerUid, collectionId) {
+      let parent = get(/databases/$(database)/documents/users/$(ownerUid)/collections/$(collectionId));
+      return isSelf(ownerUid) || (signedIn()
+        && parent.data.keys().hasAny(['collaboratorUids'])
+        && parent.data.collaboratorUids is list
+        && request.auth.uid in parent.data.collaboratorUids);
+    }
+
+    // Private per-user product state.
+    match /users/{uid}/devices/{deviceId} { allow read, write: if isSelf(uid); }
+    match /users/{uid}/preferences/{preferenceId} { allow read, write: if isSelf(uid); }
+    match /users/{uid}/following/{followId} { allow read, write: if isSelf(uid); }
+    match /users/{uid}/feedFeedback/{feedbackId} { allow read, create, update, delete: if isSelf(uid); }
+    match /users/{uid}/hiddenSources/{sourceId} { allow read, write: if isSelf(uid); }
+    match /users/{uid}/mutedTargets/{muteId} { allow read, write: if isSelf(uid); }
+    match /users/{uid}/blockedUsers/{blockedUid} { allow read, write: if isSelf(uid); }
+    match /users/{uid}/readingEvents/{articleId} { allow read, create, update, delete: if isSelf(uid); }
+    match /users/{uid}/activityDays/{dayId} { allow read, create, update, delete: if isSelf(uid); }
+    match /users/{uid}/dailyShiftDays/{dayId} { allow read, create, update, delete: if isSelf(uid); }
+    match /users/{uid}/viewHistory/{clusterId} { allow read, create, update, delete: if isSelf(uid); }
+    match /users/{uid}/savedDevelopments/{clusterId} { allow read, create, update, delete: if isSelf(uid); }
+    match /users/{uid}/savedSearches/{searchId} { allow read: if isSelf(uid); allow write: if false; }
+    match /users/{uid}/postDrafts/{draftId} { allow read, create, update, delete: if isSelf(uid); }
+    match /users/{uid}/collections/{collectionId} {
+      allow read: if isSelf(uid)
+        || (signedIn()
+          && resource.data.keys().hasAny(['visibility'])
+          && resource.data.visibility == 'public')
+        || (signedIn()
+          && resource.data.keys().hasAny(['collaboratorUids'])
+          && resource.data.collaboratorUids is list
+          && request.auth.uid in resource.data.collaboratorUids);
+      allow create: if isSelf(uid)
+        && request.resource.data.ownerUid == uid
+        && request.resource.data.visibility == 'private'
+        && request.resource.data.itemCount == 0
+        && request.resource.data.name is string
+        && request.resource.data.name.size() > 0
+        && request.resource.data.name.size() <= 80;
+      // Parent metadata is owner-controlled; itemCount is derived by the server.
+      allow update: if isSelf(uid)
+        && request.resource.data.ownerUid == uid
+        && request.resource.data.itemCount == resource.data.itemCount
+        && request.resource.data.name is string
+        && request.resource.data.name.size() > 0
+        && request.resource.data.name.size() <= 80
+        && request.resource.data.description is string
+        && request.resource.data.description.size() <= 500
+        && request.resource.data.collaboratorUids is list
+        && request.resource.data.collaboratorUids.size() <= 20
+        && request.resource.data.visibility in ['private', 'public', 'shared']
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['name','visibility','description','collaboratorUids','updatedAt']);
+      allow delete: if isSelf(uid);
+    }
+    match /users/{uid}/collections/{collectionId}/items/{clusterId} {
+      allow read: if collectionReadable(uid, collectionId);
+      allow create, update, delete: if collectionEditable(uid, collectionId);
+    }
+    match /users/{uid}/collections/{collectionId}/activity/{eventId} {
+      allow read: if collectionReadable(uid, collectionId);
+      allow create: if collectionEditable(uid, collectionId)
+        && request.resource.data.keys().hasOnly(['actorUid','actorLabel','kind','label','createdAt'])
+        && request.resource.data.actorUid == request.auth.uid
+        && request.resource.data.kind in ['collection_created','item_added','item_removed','collaborator_added','collaborator_removed','settings_updated']
+        && request.resource.data.label is string && request.resource.data.label.size() <= 240
+        && request.resource.data.actorLabel is string && request.resource.data.actorLabel.size() <= 80
+        && request.resource.data.createdAt == request.time;
+      allow delete: if isSelf(uid);
+      allow update: if false;
+    }
+    match /users/{uid}/entityVisits/{visitId} { allow read, write: if isSelf(uid); }
+    match /users/{uid}/watchlists/{watchlistId} { allow read, write: if isSelf(uid); }
+    match /users/{uid}/alerts/{alertId} { allow read, write: if isSelf(uid); }
+    match /users/{uid}/watchQuestions/{questionId} { allow read, create, update, delete: if isSelf(uid); }
+    match /users/{uid}/watchQuestions/{questionId}/evidence/{evidenceId} { allow read, create, update, delete: if isSelf(uid); }
+
+    // Restored research/productivity surfaces. Public reader signals are community content
+    // and remain strictly separate from server-owned story/intelligence evidence.
+    match /users/{uid}/savedReaderSignals/{signalId} { allow read, create, update, delete: if isSelf(uid); }
+    match /users/{uid}/forecastLedger/{forecastId} {
+      allow read, delete: if isSelf(uid);
+      allow create, update: if isSelf(uid)
+        && request.resource.data.question is string && request.resource.data.question.size() > 0 && request.resource.data.question.size() <= 400
+        && request.resource.data.probability is int && request.resource.data.probability >= 1 && request.resource.data.probability <= 99
+        && request.resource.data.targetDate is string && request.resource.data.targetDate.size() <= 40
+        && request.resource.data.status in ['open','resolved']
+        && request.resource.data.rationale is string && request.resource.data.rationale.size() <= 1600
+        && (!request.resource.data.keys().hasAny(['resolvedOutcome']) || request.resource.data.resolvedOutcome == null || request.resource.data.resolvedOutcome is bool)
+        && (!request.resource.data.keys().hasAny(['brierScore']) || request.resource.data.brierScore == null || request.resource.data.brierScore is number);
+    }
+    match /users/{uid}/claimMaps/{mapId} {
+      allow read, delete: if isSelf(uid);
+      allow create, update: if isSelf(uid)
+        && request.resource.data.claim is string && request.resource.data.claim.size() > 0 && request.resource.data.claim.size() <= 600
+        && request.resource.data.notes is string && request.resource.data.notes.size() <= 1600;
+    }
+    match /users/{uid}/claimMaps/{mapId}/evidence/{evidenceId} {
+      allow read, delete: if isSelf(uid);
+      allow create, update: if isSelf(uid)
+        && request.resource.data.role in ['supporting','challenging','context']
+        && request.resource.data.clusterId is string && request.resource.data.clusterId.size() <= 240
+        && request.resource.data.title is string && request.resource.data.title.size() <= 240
+        && request.resource.data.note is string && request.resource.data.note.size() <= 1000;
+    }
+
+    function roomReadable(ownerUid, roomId) {
+      let room = get(/databases/$(database)/documents/users/$(ownerUid)/researchRooms/$(roomId));
+      return isSelf(ownerUid) || (signedIn() && room.data.collaboratorUids is list && request.auth.uid in room.data.collaboratorUids);
+    }
+    function roomEditable(ownerUid, roomId) { return roomReadable(ownerUid, roomId); }
+    match /users/{ownerUid}/researchRooms/{roomId} {
+      allow read: if isSelf(ownerUid) || (signedIn() && resource.data.collaboratorUids is list && request.auth.uid in resource.data.collaboratorUids);
+      allow create: if isSelf(ownerUid)
+        && request.resource.data.ownerUid == ownerUid
+        && request.resource.data.name is string && request.resource.data.name.size() > 0 && request.resource.data.name.size() <= 100
+        && request.resource.data.question is string && request.resource.data.question.size() > 0 && request.resource.data.question.size() <= 400
+        && request.resource.data.description is string && request.resource.data.description.size() <= 1200
+        && request.resource.data.collaboratorUids is list && request.resource.data.collaboratorUids.size() <= 20;
+      allow update: if roomEditable(ownerUid, roomId)
+        && request.resource.data.ownerUid == resource.data.ownerUid
+        && request.resource.data.name is string && request.resource.data.name.size() > 0 && request.resource.data.name.size() <= 100
+        && request.resource.data.question is string && request.resource.data.question.size() > 0 && request.resource.data.question.size() <= 400
+        && request.resource.data.description is string && request.resource.data.description.size() <= 1200
+        && request.resource.data.collaboratorUids is list && request.resource.data.collaboratorUids.size() <= 20
+        && (isSelf(ownerUid) || request.resource.data.collaboratorUids == resource.data.collaboratorUids);
+      allow delete: if isSelf(ownerUid);
+    }
+    match /users/{ownerUid}/researchRooms/{roomId}/evidence/{evidenceId} {
+      allow read, delete: if roomReadable(ownerUid, roomId);
+      allow create, update: if roomEditable(ownerUid, roomId)
+        && request.resource.data.role in ['supporting','challenging','context']
+        && request.resource.data.clusterId is string && request.resource.data.clusterId.size() <= 240
+        && request.resource.data.title is string && request.resource.data.title.size() <= 240
+        && request.resource.data.note is string && request.resource.data.note.size() <= 1000;
+    }
+    match /users/{ownerUid}/researchRooms/{roomId}/activity/{eventId} {
+      allow read: if roomReadable(ownerUid, roomId);
+      allow create: if roomEditable(ownerUid, roomId)
+        && request.resource.data.keys().hasOnly(['actorUid','actorLabel','kind','label','createdAt'])
+        && request.resource.data.actorUid == request.auth.uid
+        && request.resource.data.kind in ['room_created','evidence_added','evidence_removed','collaborators_updated','room_updated']
+        && request.resource.data.label is string && request.resource.data.label.size() <= 240
+        && request.resource.data.actorLabel is string && request.resource.data.actorLabel.size() <= 80
+        && request.resource.data.createdAt == request.time;
+      allow delete: if isSelf(ownerUid);
+      allow update: if false;
+    }
+
+    // Trusted server creates these; the owner may read them. Notifications only expose a read-state update.
+    match /users/{uid}/notifications/{notificationId} {
+      allow read: if isSelf(uid);
+      allow update: if isSelf(uid)
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['read']);
+      allow create, delete: if false;
+    }
+    match /users/{uid}/digests/{digestId} { allow read: if isSelf(uid); allow write: if false; }
+    match /users/{uid}/exports/{exportId} { allow read: if isSelf(uid); allow write: if false; }
+    match /users/{uid}/exports/{exportId}/chunks/{chunkId} { allow read: if isSelf(uid); allow write: if false; }
+
+    // User-controlled subscriptions/requests with ownership checks.
+    match /digestSubscribers/{uid} {
+      allow read: if isSelf(uid);
+      allow create, update: if isSelf(uid) && request.resource.data.uid == uid;
+      allow delete: if isSelf(uid);
+    }
+    match /privacyRequests/{requestId} {
+      allow create: if signedIn() && request.resource.data.uid == request.auth.uid;
+      allow read: if signedIn() && resource.data.uid == request.auth.uid;
+      allow update, delete: if false;
+    }
+    match /accountDeletionRequests/{uid} {
+      allow create: if isSelf(uid) && request.resource.data.uid == uid;
+      allow read: if isSelf(uid);
+      allow update, delete: if false;
+    }
+
+
+    match /materialAlertSubscriptions/{subscriptionId} {
+      allow read, delete: if signedIn() && resource.data.uid == request.auth.uid;
+      allow create, update: if signedIn()
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.clusterId is string
+        && request.resource.data.clusterId.size() > 0
+        && request.resource.data.clusterId.size() <= 240;
+    }
+
+    match /readerSignals/{signalId} { allow read: if signedIn(); allow write: if false; }
+    match /readerSignals/{signalId}/comments/{commentId} { allow read: if signedIn(); allow write: if false; }
+    match /readerSignalReactions/{reactionId} { allow read: if signedIn() && resource.data.uid == request.auth.uid; allow write: if false; }
+    match /readerSignalAssessments/{assessmentId} { allow read: if signedIn() && resource.data.uid == request.auth.uid; allow write: if false; }
+    match /readerSignalCommentLikes/{likeId} { allow read: if signedIn() && resource.data.uid == request.auth.uid; allow write: if false; }
+
+    // Social context is deliberately separate from evidence quality. Public profiles, comments and
+    // public shares can be read by signed-in users; writes go through callable Functions.
+    match /publicProfiles/{uid} { allow read: if signedIn(); allow write: if false; }
+    match /profileHandles/{handle} { allow read: if signedIn(); allow write: if false; }
+    match /userFollows/{followId} { allow read: if signedIn(); allow write: if false; }
+    match /publicShares/{shareId} { allow read: if signedIn(); allow write: if false; }
+    match /publicShares/{shareId}/revisions/{revisionId} { allow read: if signedIn(); allow write: if false; }
+    match /publicShares/{shareId}/comments/{commentId} {
+      allow read: if signedIn();
+      allow write: if false;
+    }
+    match /postReactions/{reactionId} {
+      allow read: if signedIn() && resource.data.uid == request.auth.uid;
+      allow write: if false;
+    }
+    match /postCommentLikes/{likeId} {
+      allow read: if signedIn() && resource.data.uid == request.auth.uid;
+      allow write: if false;
+    }
+    match /postAssessments/{assessmentId} {
+      allow read: if signedIn() && resource.data.uid == request.auth.uid;
+      allow write: if false;
+    }
+    // Personal reaction/assessment state is readable only by its owner; writes are server-callable only.
+    match /developmentReactions/{reactionId} {
+      allow read: if signedIn() && resource.data.uid == request.auth.uid;
+      allow write: if false;
+    }
+    match /commentLikes/{likeId} {
+      allow read: if signedIn() && resource.data.uid == request.auth.uid;
+      allow write: if false;
+    }
+    match /communityAssessments/{assessmentId} {
+      allow read: if signedIn() && resource.data.uid == request.auth.uid;
+      allow write: if false;
+    }
+    match /storyClusters/{clusterId}/comments/{commentId} {
+      allow read: if signedIn() && resource.data.status == 'active';
+      allow write: if false;
+    }
+
+    match /intelligenceFeedback/{feedbackId} {
+      allow create: if signedIn()
+        && request.resource.data.keys().hasOnly(['reporterId','clusterId','reason','details','status','createdAt'])
+        && request.resource.data.reporterId == request.auth.uid
+        && request.resource.data.status == 'open'
+        && request.resource.data.createdAt == request.time
+        && request.resource.data.clusterId is string
+        && request.resource.data.clusterId.size() > 0
+        && request.resource.data.clusterId.size() <= 240
+        && request.resource.data.reason in ['wrong_grouping','not_materially_new','source_relationship','translation_meaning','outdated','unsupported_assessment','other']
+        && request.resource.data.details is string
+        && request.resource.data.details.size() <= 2000;
+      allow read, update, delete: if false;
+    }
+
+    // Moderation reports: strict client creation; moderation happens only through admin Functions.
+    match /reports/{reportId} {
+      allow create: if signedIn()
+        && request.resource.data.keys().hasOnly([
+          'reporterId', 'targetType', 'targetId', 'targetLabel',
+          'reason', 'details', 'status', 'createdAt'
+        ])
+        && request.resource.data.reporterId == request.auth.uid
+        && request.resource.data.status == 'open'
+        && request.resource.data.createdAt == request.time
+        && request.resource.data.targetType is string
+        && request.resource.data.targetType.size() > 0
+        && request.resource.data.targetType.size() <= 40
+        && request.resource.data.targetId is string
+        && request.resource.data.targetId.size() > 0
+        && request.resource.data.targetId.size() <= 240
+        && request.resource.data.targetLabel is string
+        && request.resource.data.targetLabel.size() <= 300
+        && request.resource.data.reason in [
+          'spam', 'harassment', 'misinformation', 'hate_or_abuse', 'privacy', 'other'
+        ]
+        && request.resource.data.details is string
+        && request.resource.data.details.size() <= 2000;
+      allow read, update, delete: if false;
+    }
+
+    // Read-only product/intelligence surfaces.
+    match /articles/{articleId} { allow read: if signedIn(); allow write: if false; }
+    match /articles/{articleId}/versions/{versionId} { allow read: if signedIn(); allow write: if false; }
+    match /articleInsights/{articleId} { allow read: if signedIn(); allow write: if false; }
+    match /articleRelations/{articleId}/related/{relatedId} {
+      allow read: if signedIn() && resource.data.eligible == true;
+      allow write: if false;
+    }
+    match /storyClusters/{clusterId} { allow read: if signedIn(); allow write: if false; }
+    match /storyClusters/{clusterId}/{document=**} { allow read: if signedIn(); allow write: if false; }
+    match /commitments/{commitmentId} { allow read: if signedIn(); allow write: if false; }
+    match /commitments/{commitmentId}/history/{historyId} { allow read: if signedIn(); allow write: if false; }
+    match /clusterAliases/{aliasId} { allow read: if signedIn(); allow write: if false; }
+    match /sourceProfiles/{sourceId} { allow read: if signedIn(); allow write: if false; }
+    match /trends/{trendId} { allow read: if signedIn(); allow write: if false; }
+    match /timelines/{timelineId} { allow read: if signedIn(); allow write: if false; }
+    match /timelines/{timelineId}/events/{eventId} { allow read: if signedIn(); allow write: if false; }
+    match /entityAliases/{aliasId} { allow read: if signedIn(); allow write: if false; }
+    match /topicAliases/{aliasId} { allow read: if signedIn(); allow write: if false; }
+    match /entityRelations/{relationId} { allow read: if signedIn(); allow write: if false; }
+    match /marketContext/{observationId} { allow read: if signedIn(); allow write: if false; }
+    match /qualityMetrics/{docId} { allow read: if signedIn(); allow write: if false; }
+    match /forecastCalibration/{docId} { allow read: if signedIn(); allow write: if false; }
+
+    // Forecasts feed quality/calibration metrics, so clients must never be able to
+    // self-resolve outcomes or edit Brier/calibration fields. the forecast ledger remains
+    // server-owned until a dedicated callable with field-level validation exists.
+    match /forecastPredictions/{forecastId} {
+      allow read: if signedIn();
+      allow write: if false;
+    }
+
+    // Backend-only operational/internal state.
+    match /trendCounters/{document=**} { allow read, write: if false; }
+    match /trendClusterEvents/{eventId} { allow read, write: if false; }
+    match /sourceProfiles/{sourceId}/contributions/{articleId} { allow read, write: if false; }
+    match /alertSubscriptions/{subscriptionId} { allow read, write: if false; }
+    match /sourceRegistry/{sourceId} { allow read, write: if false; }
+    match /savedSearchAlertIndex/{subscriptionId} { allow read, write: if false; }
+    match /ingestionRuns/{runId} { allow read, write: if false; }
+    match /editorialReviews/{reviewId} { allow read, write: if false; }
+
+    // Default deny. Any additional collection must receive an explicit rule before it is exposed to clients.
+    match /{document=**} { allow read, write: if false; }
+  }
+}
