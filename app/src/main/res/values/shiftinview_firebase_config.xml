@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Production configuration boundary. Keep these blank for the closed fictional preview.
+      For a real Firebase project, copy the public Android app values from Firebase console.
+      Firebase API keys are app identifiers, not server secrets; privileged credentials never belong here.
+    -->
+    <string name="shiftinview_firebase_project_id" translatable="false"></string>
+    <string name="shiftinview_firebase_app_id" translatable="false"></string>
+    <string name="shiftinview_firebase_api_key" translatable="false"></string>
+    <string name="shiftinview_firebase_sender_id" translatable="false"></string>
+    <string name="shiftinview_firebase_storage_bucket" translatable="false"></string>
+    <!-- OAuth 2.0 Web application client ID used by Android Credential Manager Sign in with Google. -->
+    <string name="shiftinview_google_web_client_id" translatable="false"></string>
+    <!-- Optional HTTPS endpoint/custom domain for Open Graph rich share previews, e.g. https://.../shiftInViewSharePreview -->
+    <string name="shiftinview_public_share_base_url" translatable="false"></string>
+</resources>

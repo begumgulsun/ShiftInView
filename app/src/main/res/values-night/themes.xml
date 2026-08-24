@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ShiftInView" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#8EA6FF</item>
+        <item name="colorPrimaryVariant">#8EA6FF</item>
+        <item name="colorOnPrimary">#0B1020</item>
+        <item name="colorSecondary">#57C7B1</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">#10131A</item>
+        <item name="android:statusBarColor">#10131A</item>
+    </style>
+</resources>

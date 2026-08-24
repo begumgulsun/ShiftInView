@@ -1,0 +1,11 @@
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/shiftinview_nav_graph"
+    android:label="ShiftInView"
+    app:startDestination="@id/shiftinview_for_you">
+    <fragment android:id="@+id/shiftinview_for_you" android:name="com.shiftinview.app.ShiftInViewForYouFragment" android:label="@string/shiftinview_nav_today" />
+    <fragment android:id="@+id/shiftinview_explore" android:name="com.shiftinview.app.ShiftInViewExploreFragment" android:label="@string/shiftinview_nav_explore" />
+    <fragment android:id="@+id/shiftinview_create" android:name="com.shiftinview.app.ShiftInViewCreateFragment" android:label="@string/shiftinview_nav_create" />
+    <fragment android:id="@+id/shiftinview_community" android:name="com.shiftinview.app.ShiftInViewCommunityFragment" android:label="@string/shiftinview_nav_community" />
+    <fragment android:id="@+id/shiftinview_profile" android:name="com.shiftinview.app.ShiftInViewProfileFragment" android:label="@string/shiftinview_nav_profile" />
+</navigation>

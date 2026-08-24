@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">ShiftInView</string>
+    <string name="shiftinview_app_name">ShiftInView</string>
+    <string name="shiftinview_nav_for_you">For You</string>
+    <string name="shiftinview_nav_following">Following</string>
+    <string name="shiftinview_nav_explore">Explore</string>
+    <string name="shiftinview_nav_shifts">Shifts</string>
+    <string name="shiftinview_nav_profile">Profile</string>
+    <string name="shiftinview_nav_today">Today</string>
+    <string name="shiftinview_nav_create">Create</string>
+    <string name="shiftinview_nav_community">Community</string>
+</resources>

@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">ShiftInView</string>
+    <string name="shiftinview_app_name">ShiftInView</string>
+    <string name="shiftinview_nav_for_you">Sana Özel</string>
+    <string name="shiftinview_nav_following">Takip</string>
+    <string name="shiftinview_nav_explore">Keşfet</string>
+    <string name="shiftinview_nav_shifts">Özetler</string>
+    <string name="shiftinview_nav_profile">Profil</string>
+    <string name="shiftinview_nav_today">Bugün</string>
+    <string name="shiftinview_nav_create">Oluştur</string>
+    <string name="shiftinview_nav_community">Topluluk</string>
+</resources>

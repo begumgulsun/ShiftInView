@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <queries>
+        <intent><action android:name="android.speech.RecognitionService" /></intent>
+        <intent><action android:name="android.intent.action.TTS_SERVICE" /></intent>
+    </queries>
+    <application
+        android:name=".ShiftInViewApplication"
+        android:allowBackup="true"
+        android:enableOnBackInvokedCallback="true"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="ShiftInView"
+        android:localeConfig="@xml/locales_config"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ShiftInView"
+        android:usesCleartextTraffic="false">
+        <activity android:name=".ShiftInViewMainActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".ShiftInViewAccountSecurityActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewAuthActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewReaderSignalsActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewReaderSignalDetailActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewSignalComposerActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewResearchRoomsActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewResearchRoomActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewForecastLedgerActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewClaimEvidenceMapsActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewClaimEvidenceMapActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewHashtagActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewAdvancedSearchActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewSavedSearchesActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewSourcePanelActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewCoverageCompareActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewSignalHistoryActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewPostHistoryActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewPostDiscussionActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewExpertsActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewCoAuthorInviteActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewAlertsActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewAnalysisLensActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewAppearanceActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewReadingExperienceActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewResearchToolsActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewSettingsSearchActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewArticleDetailActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewAsOfViewActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewCatchUpActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewClusterDetailActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewCollectionDetailActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewCollectionPickerActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewCommentsActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewCommunityActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewDigestDetailActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewEcosystemActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewEntityPageActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewFollowingActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewFollowingFeedActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewFeedControlsActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewForesightActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewShiftsActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewGlossaryActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewIntelligenceDeepDiveActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewIntelligenceFeedbackActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewLanguageActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewLibraryActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewMarketContextActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewMethodologyActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewNotificationCenterActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewProgressActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewProfileStudioActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewWidgetSetupActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewDraftsActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewProfileTimelineActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewWalkthroughActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewOfflinePackActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewCollectionActivityLogActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewResearchRoomActivityLogActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewOfflineBriefsActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewOnboardingActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewPeopleListActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewPersonalizationControlsActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewPrivacyAccountActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewPrivacyDataUseActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewPublicProfileActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewQualityDashboardActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewSafetyCenterActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewShareToProfileActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewWatchQuestionActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewWatchlistDetailActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewWatchlistsActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewDailyRouteActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewShiftingNowActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewContributorSpotlightsActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewCommunityStandardsActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewContributionImpactActivity" android:exported="false" />
+        <activity android:name=".ShiftInViewDeepLinkActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="shiftinview" android:host="development" />
+            </intent-filter>
+        </activity>
+        <receiver android:name=".ShiftInViewQuickGlanceWidgetProvider" android:exported="false">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/shiftinview_quick_glance_widget_info" />
+        </receiver>
+        <service android:name=".ShiftInViewMessagingService" android:exported="false">
+            <intent-filter><action android:name="com.google.firebase.MESSAGING_EVENT" /></intent-filter>
+        </service>
+        <service android:name="androidx.appcompat.app.AppLocalesMetadataHolderService" android:enabled="false" android:exported="false">
+            <meta-data android:name="autoStoreLocales" android:value="true" />
+        </service>
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.shiftinview.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/shiftinview_file_paths" />
+        </provider>
+    </application>
+</manifest>
