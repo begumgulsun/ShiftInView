@@ -1,6 +1,6 @@
 # Portfolio Review License
 
-Copyright © 2026. All rights reserved.
+Copyright © 2026 Begüm Gülsün. All rights reserved.
 
 This repository is made available for educational, academic-admission and professional portfolio review purposes only. **This is not an open-source license.**
 
